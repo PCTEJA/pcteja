@@ -1,0 +1,47 @@
+name: Update merged PR skyline
+
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/merge-skyline.yml'
+      - 'scripts/render_merges.py'
+      - 'scripts/test_merges.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-skyline
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'PCTEJA/pcteja'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: main
+      - name: Check renderer
+        run: python3 -m unittest discover -s scripts -p 'test_merges.py'
+      - name: Read public merges and draw both themes
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/render_merges.py
+      - name: Publish only changed profile files
+        run: |
+          git add -- README.md profile/city-light.svg profile/city-dark.svg
+          if git diff --cached --quiet; then
+            echo "Profile is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public merge totals, PR links and skyline'
+          git push origin HEAD:main

@@ -13,24 +13,40 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 ## Open source
 
-Each building represents a repository outside my account. Each floor is one [merged pull request](https://github.com/search?q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA&type=pullrequests).
+<!-- skyline:start -->
+**[38 merged pull requests across 21 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**apache/fineract #7194**](https://github.com/apache/fineract/pull/7194)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="Isometric city of merged pull requests grouped by Microsoft, Apache, AI and ML, developer tools, and apps and SDKs. Links to individual pull requests follow.">
+  <img src="profile/city-light.svg" width="100%" alt="38 merged pull requests across 21 repositories. One floor per merge. Latest merge in apache/fineract.">
 </picture>
+<!-- skyline:end -->
 
-### Six fixes worth a look
+### Building
 
-- **[Microsoft debugpy #2096](https://github.com/microsoft/debugpy/pull/2096) · Keep the terminal alive after debugging.** When a Python program exited, PowerShell on Unix could lose access to the terminal. I restored control to the launcher when the program finished.
-- **[ElevenLabs #1207](https://github.com/elevenlabs/packages/pull/1207) · Release the microphone when a call ends.** Hanging up mid-switch could leave the new microphone active for about 30 seconds. The client now stops the audio track as soon as it detects the session has ended.
-- **[Apache Airflow #77290](https://github.com/apache/airflow/pull/77290) · Keep heartbeats running during log uploads.** In a test with 400 simulated uploads, Airflow's main loop stalled for 40 seconds. Moving uploads to a worker pool let the loop return almost immediately.
-- **[vLLM #70435](https://github.com/vllm-project/vllm/pull/70435) · Preserve precision across GPUs.** Rounding an intermediate value to BF16 distorted the combined attention output. Keeping it in FP32 brought the worst relative error in the reported test cases down from 2.5% to 0.3%.
-- **[Apache PyIceberg #4505](https://github.com/apache/iceberg-python/pull/4505) · Split oversized writes.** A large Arrow batch could land in a single file regardless of the configured target size. The writer now slices the batch without copying the underlying data.
-- **[Ruff #31803](https://github.com/astral-sh/ruff/pull/31803) · Keep async functions awaitable.** Ruff suggested replacing an async addition function with `operator.add`. That would give callers a number where they expected a coroutine. The rule now skips async functions.
+- **[CachePerch](https://github.com/PCTEJA/CachePerch)** [![CachePerch stars](https://img.shields.io/github/stars/PCTEJA/CachePerch?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/CachePerch/stargazers) — Run Qwen3 offline on a CPU. Both Linux builds completed a chat in a [1 GiB container](https://github.com/PCTEJA/CachePerch/blob/cacheperch/qwen3-cpu/docs/GITHUB-CPU-VALIDATION.md).
+- **[PocketRoute Tiny](https://github.com/PCTEJA/PocketRoute-Tiny)** [![PocketRoute Tiny stars](https://img.shields.io/github/stars/PCTEJA/PocketRoute-Tiny?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/PocketRoute-Tiny/stargazers) — A 4.4M-parameter model that decides when to suggest an intent and when to defer. [Read the study](https://github.com/PCTEJA/PocketRoute-Tiny/blob/main/RESEARCH.md).
+- **[ZHUDDLE](https://github.com/PCTEJA/zhuddle-python)** [![ZHUDDLE stars](https://img.shields.io/github/stars/PCTEJA/zhuddle-python?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/zhuddle-python/stargazers) — Learn Python through 56 coding missions with instant feedback and notebook exports. [Try a lesson](https://zhuddle.com/).
+- **[Quiet Cuts](https://github.com/PCTEJA/quiet-cuts)** [![Quiet Cuts stars](https://img.shields.io/github/stars/PCTEJA/quiet-cuts?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/quiet-cuts/stargazers) — Explore public layoff notices from California, New York, and Washington and trace each record to its source.
+- **[Intro to MCP](https://github.com/PCTEJA/intro_to_mcp)** [![Intro to MCP stars](https://img.shields.io/github/stars/PCTEJA/intro_to_mcp?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/intro_to_mcp/stargazers) — A hands-on introduction to how AI applications connect to tools and data through the Model Context Protocol.
+- **[Solar Power Predictor](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR)** [![Solar Power Predictor stars](https://img.shields.io/github/stars/PCTEJA/SOLAR-POWER-PREDICTOR?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR/stargazers) — Forecast next-day solar generation from weather and meter readings. [Research paper](https://doi.org/10.1109/SIBIRCON48586.2019.8958063).
 
+### Contributing to
+
+- **[Microsoft debugpy](https://github.com/microsoft/debugpy)** [![Microsoft debugpy stars](https://img.shields.io/github/stars/microsoft/debugpy?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/microsoft/debugpy/stargazers) — Restored terminal control after debugging so PowerShell on Unix could keep running. [#2096](https://github.com/microsoft/debugpy/pull/2096)
+- **[Apache Airflow](https://github.com/apache/airflow)** [![Apache Airflow stars](https://img.shields.io/github/stars/apache/airflow?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/apache/airflow/stargazers) — Moved log uploads off the main loop to keep heartbeats running during a burst of completed triggers. [#77290](https://github.com/apache/airflow/pull/77290)
+- **[vLLM](https://github.com/vllm-project/vllm)** [![vLLM stars](https://img.shields.io/github/stars/vllm-project/vllm?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/vllm-project/vllm/stargazers) — Preserved FP32 precision across GPUs, reducing peak relative error from 2.5% to 0.3% in the reported tests. [#70435](https://github.com/vllm-project/vllm/pull/70435)
+- **[JAX](https://github.com/jax-ml/jax)** [![JAX stars](https://img.shields.io/github/stars/jax-ml/jax?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/jax-ml/jax/stargazers) — Preserved the correct batch axis when combining `vmap` and `checkpoint` on custom output types. [#43357](https://github.com/jax-ml/jax/pull/43357)
+- **[Ruff](https://github.com/astral-sh/ruff)** [![Ruff stars](https://img.shields.io/github/stars/astral-sh/ruff?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/astral-sh/ruff/stargazers) — Stopped the linter from suggesting replacements that break `await` on async functions. [#31803](https://github.com/astral-sh/ruff/pull/31803)
+- **[Ray](https://github.com/ray-project/ray)** [![Ray stars](https://img.shields.io/github/stars/ray-project/ray?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/ray-project/ray/stargazers) — Kept scheduling preferences intact when Ray Data combines consecutive projections. [#68790](https://github.com/ray-project/ray/pull/68790)
+- **[ElevenLabs](https://github.com/elevenlabs/packages)** [![ElevenLabs stars](https://img.shields.io/github/stars/elevenlabs/packages?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/elevenlabs/packages/stargazers) — Released the microphone promptly when a call ended during an input device switch. [#1207](https://github.com/elevenlabs/packages/pull/1207)
+- **[Apache PyIceberg](https://github.com/apache/iceberg-python)** [![Apache PyIceberg stars](https://img.shields.io/github/stars/apache/iceberg-python?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/apache/iceberg-python/stargazers) — Split large Arrow batches into target-sized files without copying the underlying data. [#4505](https://github.com/apache/iceberg-python/pull/4505)
+- **[Microsoft TypeSpec](https://github.com/microsoft/typespec)** [![Microsoft TypeSpec stars](https://img.shields.io/github/stars/microsoft/typespec?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/microsoft/typespec/stargazers) — Escaped triple quotes in generated Python documentation so embedded examples could not break the client code. [#12780](https://github.com/microsoft/typespec/pull/12780)
+- **[Apache Fineract](https://github.com/apache/fineract)** [![Apache Fineract stars](https://img.shields.io/github/stars/apache/fineract?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/apache/fineract/stargazers) — Switched account number format lookups to QueryDSL. [#7194](https://github.com/apache/fineract/pull/7194)
+
+<!-- merges:start -->
 <details>
-<summary><b>38 merged pull requests, by repository</b></summary>
+<summary><b>38 merged pull requests across 21 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -54,23 +70,10 @@ Each building represents a repository outside my account. Each floor is one [mer
 - ray-project/ray · [#68155](https://github.com/ray-project/ray/pull/68155) · [#68790](https://github.com/ray-project/ray/pull/68790)
 - vllm-project/vllm · [#70435](https://github.com/vllm-project/vllm/pull/70435)
 
-[See all merged pull requests on GitHub →](https://github.com/search?q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA&type=pullrequests)
+[See all merged pull requests on GitHub →](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)
 
 </details>
-
-## Projects
-
-**[CachePerch](https://github.com/PCTEJA/CachePerch)** · [CPU benchmarks](https://github.com/PCTEJA/CachePerch/blob/cacheperch/qwen3-cpu/docs/GITHUB-CPU-VALIDATION.md)<br>
-Run Qwen3-0.6B offline on an x86-64 CPU with the Colibri C engine. Both Linux builds completed a chat in a **1 GiB container** with networking disabled.
-
-**[PocketRoute Tiny](https://github.com/PCTEJA/PocketRoute-Tiny)** · [Working paper](https://github.com/PCTEJA/PocketRoute-Tiny/blob/main/RESEARCH.md)<br>
-Can a 4.4M-parameter model tell “move my appointment” from “I never asked you to move my appointment”? I tested when it should suggest a label and when it should defer. On a fresh challenge set, the refined model cut false accepts from **25 to 13 out of 48** unsupported requests.
-
-**[ZHUDDLE](https://github.com/PCTEJA/zhuddle-python)** · [Try a Python lesson](https://zhuddle.com/)<br>
-A browser-based Python classroom with 56 coding missions. Students write code, get feedback, and export their work as notebooks without installing Python.
-
-**[Solar Power Predictor](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR)** · [Research paper](https://doi.org/10.1109/SIBIRCON48586.2019.8958063)<br>
-Forecasts tomorrow's solar generation from weather data and past meter readings. I tested the interface with data from a solar plant in southern Russia.
+<!-- merges:end -->
 
 ## Say hi
 

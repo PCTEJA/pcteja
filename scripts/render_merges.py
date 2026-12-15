@@ -1,40 +1,78 @@
-"""Render a skyline of public merged PRs outside the profile owner's repositories."""
+"""Synchronize public external merges, the profile index and both skyline themes."""
 
-from collections import Counter
+from collections import Counter, defaultdict
+from datetime import date, datetime, timezone, timedelta
 from html import escape
 import json
 import os
 from pathlib import Path
-from urllib.parse import urlencode
+import re
+from urllib.parse import quote_plus, urlencode
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree
+
+SEARCH = 'https://github.com/search?type=pullrequests&q='
 
 
-def merged_counts(user):
-    query = f'author:{user} is:pr is:merged is:public -user:{user}'
-    seen = set()
-    counts = Counter()
-    for page in range(1, 11):
-        params = urlencode(dict(q=query, per_page=100, page=page, sort='created', order='asc'))
-        request = Request('https://api.github.com/search/issues?' + params, headers={
-            'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'],
-            'User-Agent': 'github-profile-skyline',
-            'Accept': 'application/vnd.github+json',
-        })
-        with urlopen(request, timeout=25) as response:
-            data = json.load(response)
-        if data['incomplete_results'] or data['total_count'] > 1000:
-            raise ValueError('Incomplete GitHub search. Keep the previous skyline.')
-        for pr in data['items']:
-            repo = pr['repository_url'].split('/repos/')[1]
-            key = repo, pr['number']
-            if pr['pull_request']['merged_at'] and key not in seen:
-                counts[repo] += 1
-                seen.add(key)
-        if len(seen) == data['total_count'] and seen:
-            return counts
-        if len(data['items']) < 100:
-            break
-    raise ValueError('Missing merges. Keep the previous skyline.')
+def search(query, page):
+    params = urlencode(dict(q=query, per_page=100, page=page, sort='created', order='asc'))
+    request = Request('https://api.github.com/search/issues?' + params, headers={
+        'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'],
+        'User-Agent': 'github-profile-skyline',
+        'Accept': 'application/vnd.github+json',
+    })
+    with urlopen(request, timeout=25) as response:
+        return json.load(response)
+
+
+def query_for(user):
+    return f'author:{user} is:pr is:merged is:public -user:{user}'
+
+
+def public_merges(user):
+    # Partition by merge date if the search API's 1,000-result cap is reached.
+    def collect(start, end, split=False):
+        query = query_for(user)
+        if split:
+            query += f' merged:{start}..{end}'
+        found = {}
+        for page in range(1, 11):
+            result = search(query, page)
+            if result['incomplete_results']:
+                raise ValueError('Incomplete GitHub search')
+            if page == 1:
+                total = result['total_count']
+                if total > 1000:
+                    if start >= end:
+                        raise ValueError('More than 1,000 merges on a single date')
+                    mid = start + (end-start)//2
+                    pair = collect(start, mid, True)
+                    pair.update(collect(mid+timedelta(days=1), end, True))
+                    if len(pair) != total:
+                        raise ValueError('Search results changed during partitioning')
+                    return pair
+            if result['total_count'] != total:
+                raise ValueError('Search results changed between pages')
+            for pr in result['items']:
+                repo = pr['repository_url'].split('/repos/')[-1]
+                number = pr['number']
+                when = pr['pull_request']['merged_at']
+                if (not re.fullmatch(r'[A-Za-z0-9-]+/[A-Za-z0-9_.-]+', repo)
+                        or repo.split('/')[0].lower() == user.lower()
+                        or pr['user']['login'].lower() != user.lower()
+                        or not isinstance(number, int) or number <= 0 or not when):
+                    raise ValueError('Unexpected pull request in public results')
+                found[repo, number] = when
+            if len(found) == total:
+                return found
+            if len(result['items']) < 100:
+                break
+        raise ValueError('Missing or duplicate search results')
+
+    result = collect(date(2008, 1, 1), datetime.now(timezone.utc).date())
+    if not result:
+        raise ValueError('Empty search response. Preserving previous profile.')
+    return result
 
 
 # The first two districts follow GitHub organizations. The others group projects by use.
@@ -69,7 +107,7 @@ def district(repo):
     return 5
 
 
-def skyline(counts, dark):
+def skyline(counts, dark, latest, number):
     bg, end, ink, muted, line, lamp, garden = (
         ('#080e20', '#121d39', '#f2f6ff', '#adc0df', '#536990', '#fff4bc', '#1c805f') if dark else
         ('#ffffff', '#ecf2ff', '#121f3a', '#425372', '#afc5e4', '#fffde7', '#27946a'))
@@ -83,9 +121,10 @@ def skyline(counts, dark):
         rows.append(entries[:capacity])
         for pos in range(capacity, len(entries), 9):
             rows.append(entries[pos:pos+9])
-    height = 900 + 212*(len(rows)-3) + (42 if len(rows[-1]) > 5 else 0)
+    height = 900 + 212*(len(rows)-3) + 44*max(0, len(rows[-1])-5)
     total = sum(counts.values())
     detail = ', '.join(f'{escape(k)}: {v}' for k, v in sorted(counts.items()))
+    accent = '#ffcf55' if dark else '#b35600'
     parts = []
     add = parts.append
     add(f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="{height}" viewBox="0 0 1020 {height}" role="img" aria-labelledby="t d">
@@ -141,6 +180,9 @@ text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;f
         add(f'<rect x="{x}" y="{y-13}" width="13" height="13" rx="3" fill="{main}"/>')
         add(f'<text x="{x+22}" y="{y}" class="name">{escape(name)} <tspan font-weight="bold" style="fill:{tint if dark else deep}">{sum(n for _, n in bucket)}</tspan></text>')
 
+    add(f'''<g transform="translate(47 277)">
+<circle r="6" fill="{accent}"/><circle class="beacon" r="10" fill="none" stroke="{accent}" stroke-width="1.5"/>
+<text x="16" y="6" font-size="17" font-weight="600" style="fill:{accent}">Latest merge · #{number}</text></g>''')
     for row, entries in enumerate(rows):
         # The avenue rises by half its horizontal length. Coordinates start at its high end.
         x = 762 if row == 0 else 778
@@ -184,7 +226,8 @@ text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;f
             add(f'<g transform="translate({x} {y})"><title>{escape(repo)} · {n}</title>')
             add('<path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>')
             add(f'<use xlink:href="#{"tree" if j%3!=1 else "light"}" x="36" y="-18"/>')
-            scale = min(1, (115 if row == 0 or (row == 1 and j > 5) else 68)/(n*19))
+            limit = 115 if row == 0 or (row == 1 and j > 5) else 77
+            scale = min(1, limit/(n*19))
             add(f'<g transform="scale(1 {scale:.4f})"><g class="tower" style="animation-delay:{(len(entries)-j)*.07:.2f}s">')
             for floor in range(n):
                 add(f'<use xlink:href="#floor{i}" y="{-19*floor}"/>')
@@ -194,16 +237,64 @@ text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;f
 <path d="M-9 -4.5v-6L0 -6v6Z" fill="{main}"/><path d="M0 0v-6l9 -4.5v6Z" fill="{deep}"/>
 <path d="M0 -6L-9 -10.5 0 -15 9 -10.5Z" fill="{tint}" stroke="{main}" stroke-width=".7"/></g>''')
             add('</g></g>')
+            if repo == latest:
+                # Keep the beacon round even as the tower grows.
+                top = -(19*n + (22 if n >= 2 else 16))*scale
+                add(f'''<g transform="translate(0 {top:.2f})">
+<path d="M0 0V-11" stroke="{accent}" stroke-width="2"/>
+<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
+<circle class="beacon" cy="-12" r="11" fill="none" stroke="{accent}" stroke-width="2.5"/>
+</g>''')
             add(f'''<path d="M42 40l13 7" fill="none" stroke="{main}" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:{tint if dark else deep}">{n}</tspan> {escape(label)}</text></g>''')
     add(f'<text x="981" y="{height-27}" text-anchor="end" font-size="17" style="fill:{muted}">1 building per repo · 1 floor per merged PR</text></svg>')
     return '\n'.join(parts)+'\n'
 
 
+def replace_section(text, key, body):
+    start, end = (f'<!-- {key}:{boundary} -->' for boundary in ('start', 'end'))
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+        raise ValueError(f'Missing or ambiguous {key} markers')
+    return text.split(start)[0] + start + '\n' + body.strip() + '\n' + end + text.split(end)[1]
+
+
+def profile_text(text, user, merges):
+    grouped = defaultdict(list)
+    for repo, number in merges:
+        grouped[repo].append(number)
+    link = SEARCH + quote_plus(query_for(user))
+    latest, num = max(merges, key=lambda key: (merges[key], key))
+    stats = f'{len(merges)} merged pull requests across {len(grouped)} repositories'
+    summary = f"""**[{stats}]({link})** · Latest merge [**{latest} #{num}**](https://github.com/{latest}/pull/{num})
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
+  <img src="profile/city-light.svg" width="100%" alt="{stats}. One floor per merge. Latest merge in {latest}.">
+</picture>"""
+    index = ['<details>', f'<summary><b>{stats}</b></summary>', '']
+    for repo in sorted(grouped, key=str.lower):
+        links = [f'[#{n}](https://github.com/{repo}/pull/{n})' for n in sorted(grouped[repo])]
+        index.append('- ' + repo + ' · ' + ' · '.join(links))
+    index.extend(['', f'[See all merged pull requests on GitHub →]({link})', '', '</details>'])
+    text = replace_section(text, 'skyline', summary)
+    return replace_section(text, 'merges', '\n'.join(index))
+
+
 def render(user):
-    counts = merged_counts(user)
+    merges = public_merges(user)
+    latest, number = max(merges, key=lambda key: (merges[key], key))
+    counts = Counter(repo for repo, _ in merges)
+    readme = Path('README.md')
+    outputs = {readme: profile_text(readme.read_text(encoding='utf-8'), user, merges)}
     for theme in ('light', 'dark'):
-        Path(f'profile/city-{theme}.svg').write_text(skyline(counts, theme == 'dark'), encoding='utf-8')
+        svg = skyline(counts, theme == 'dark', latest, number)
+        ElementTree.fromstring(svg)
+        outputs[Path(f'profile/city-{theme}.svg')] = svg
+    # Never touch a hand-written section or produce a timestamp-only commit.
+    for path, content in outputs.items():
+        if not path.exists() or path.read_text(encoding='utf-8') != content:
+            path.write_text(content, encoding='utf-8')
+    print(f'{len(merges)} public external merges in {len(counts)} repositories')
 
 
 if __name__ == '__main__':

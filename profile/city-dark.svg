@@ -77,6 +77,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <text x="257" y="213" class="name">Dev tools <tspan font-weight="bold" style="fill:#c19cff">7</tspan></text>
 <rect x="40" y="232" width="13" height="13" rx="3" fill="#e65d80"/>
 <text x="62" y="245" class="name">Apps &amp; SDKs <tspan font-weight="bold" style="fill:#ff9bb3">7</tspan></text>
+<g transform="translate(47 277)">
+<circle r="6" fill="#ffcf55"/><circle class="beacon" r="10" fill="none" stroke="#ffcf55" stroke-width="1.5"/>
+<text x="16" y="6" font-size="17" font-weight="600" style="fill:#ffcf55">Latest merge · #7194</text></g>
 <g transform="translate(762 164)">
 <path d="M0 -42l84 42 -258 129.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#253755"/>
@@ -179,6 +182,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <use xlink:href="#floor1" y="0"/>
 <use xlink:href="#roof1" y="-19"/>
 </g></g>
+<g transform="translate(0 -35.00)">
+<path d="M0 0V-11" stroke="#ffcf55" stroke-width="2"/>
+<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
+<circle class="beacon" cy="-12" r="11" fill="none" stroke="#ffcf55" stroke-width="2.5"/>
+</g>
 <path d="M42 40l13 7" fill="none" stroke="#ed8736" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#ffc589">1</tspan> fineract</text></g>
 <g transform="translate(778 399)">
