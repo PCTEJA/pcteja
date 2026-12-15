@@ -22,15 +22,6 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 </picture>
 <!-- skyline:end -->
 
-### Building
-
-- **[CachePerch](https://github.com/PCTEJA/CachePerch)** [![CachePerch stars](https://img.shields.io/github/stars/PCTEJA/CachePerch?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/CachePerch/stargazers) — Run Qwen3 offline on a CPU. Both Linux builds completed a chat in a [1 GiB container](https://github.com/PCTEJA/CachePerch/blob/cacheperch/qwen3-cpu/docs/GITHUB-CPU-VALIDATION.md).
-- **[PocketRoute Tiny](https://github.com/PCTEJA/PocketRoute-Tiny)** [![PocketRoute Tiny stars](https://img.shields.io/github/stars/PCTEJA/PocketRoute-Tiny?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/PocketRoute-Tiny/stargazers) — A 4.4M-parameter model that decides when to suggest an intent and when to defer. [Read the study](https://github.com/PCTEJA/PocketRoute-Tiny/blob/main/RESEARCH.md).
-- **[ZHUDDLE](https://github.com/PCTEJA/zhuddle-python)** [![ZHUDDLE stars](https://img.shields.io/github/stars/PCTEJA/zhuddle-python?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/zhuddle-python/stargazers) — Learn Python through 56 coding missions with instant feedback and notebook exports. [Try a lesson](https://zhuddle.com/).
-- **[Quiet Cuts](https://github.com/PCTEJA/quiet-cuts)** [![Quiet Cuts stars](https://img.shields.io/github/stars/PCTEJA/quiet-cuts?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/quiet-cuts/stargazers) — Explore public layoff notices from California, New York, and Washington and trace each record to its source.
-- **[Intro to MCP](https://github.com/PCTEJA/intro_to_mcp)** [![Intro to MCP stars](https://img.shields.io/github/stars/PCTEJA/intro_to_mcp?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/intro_to_mcp/stargazers) — A hands-on introduction to how AI applications connect to tools and data through the Model Context Protocol.
-- **[Solar Power Predictor](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR)** [![Solar Power Predictor stars](https://img.shields.io/github/stars/PCTEJA/SOLAR-POWER-PREDICTOR?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR/stargazers) — Forecast next-day solar generation from weather and meter readings. [Research paper](https://doi.org/10.1109/SIBIRCON48586.2019.8958063).
-
 ### Contributing to
 
 - **[Microsoft debugpy](https://github.com/microsoft/debugpy)** [![Microsoft debugpy stars](https://img.shields.io/github/stars/microsoft/debugpy?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/microsoft/debugpy/stargazers) — Restored terminal control after debugging so PowerShell on Unix could keep running. [#2096](https://github.com/microsoft/debugpy/pull/2096)
@@ -74,6 +65,15 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 </details>
 <!-- merges:end -->
+
+### Building
+
+- **[CachePerch](https://github.com/PCTEJA/CachePerch)** [![CachePerch stars](https://img.shields.io/github/stars/PCTEJA/CachePerch?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/CachePerch/stargazers) — Run Qwen3 offline on a CPU. Both Linux builds completed a chat in a [1 GiB container](https://github.com/PCTEJA/CachePerch/blob/cacheperch/qwen3-cpu/docs/GITHUB-CPU-VALIDATION.md).
+- **[PocketRoute Tiny](https://github.com/PCTEJA/PocketRoute-Tiny)** [![PocketRoute Tiny stars](https://img.shields.io/github/stars/PCTEJA/PocketRoute-Tiny?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/PocketRoute-Tiny/stargazers) — A 4.4M-parameter model that decides when to suggest an intent and when to defer. [Read the study](https://github.com/PCTEJA/PocketRoute-Tiny/blob/main/RESEARCH.md).
+- **[ZHUDDLE](https://github.com/PCTEJA/zhuddle-python)** [![ZHUDDLE stars](https://img.shields.io/github/stars/PCTEJA/zhuddle-python?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/zhuddle-python/stargazers) — Learn Python through 56 coding missions with instant feedback and notebook exports. [Try a lesson](https://zhuddle.com/).
+- **[Quiet Cuts](https://github.com/PCTEJA/quiet-cuts)** [![Quiet Cuts stars](https://img.shields.io/github/stars/PCTEJA/quiet-cuts?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/quiet-cuts/stargazers) — Explore public layoff notices from California, New York, and Washington and trace each record to its source.
+- **[Intro to MCP](https://github.com/PCTEJA/intro_to_mcp)** [![Intro to MCP stars](https://img.shields.io/github/stars/PCTEJA/intro_to_mcp?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/intro_to_mcp/stargazers) — A hands-on introduction to how AI applications connect to tools and data through the Model Context Protocol.
+- **[Solar Power Predictor](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR)** [![Solar Power Predictor stars](https://img.shields.io/github/stars/PCTEJA/SOLAR-POWER-PREDICTOR?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR/stargazers) — Forecast next-day solar generation from weather and meter readings. [Research paper](https://doi.org/10.1109/SIBIRCON48586.2019.8958063).
 
 ## Say hi
 
