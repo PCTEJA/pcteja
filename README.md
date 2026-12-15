@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/teja-dark.svg">
-  <img src="assets/teja-light.svg" width="100%" alt="Teja P C · Software engineer working on machine learning and data systems">
+  <img src="assets/teja-light.svg" width="100%" alt="Teja P C · Software engineer working on machine learning and data systems · UNT, Foot Locker and TCS">
 </picture>
 
 ### I fix bugs that show up after you hit Stop.
@@ -17,7 +17,7 @@ Each building represents a repository outside my account. Each floor is one [mer
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/merges-dark.svg">
-  <img src="profile/merges-light.svg" width="100%" alt="Merged pull requests grouped by Microsoft, Apache, and other projects. Links to individual pull requests follow.">
+  <img src="profile/merges-light.svg" width="100%" alt="Isometric city of merged pull requests grouped by Microsoft, Apache, AI and ML, developer tools, and apps and SDKs. Links to individual pull requests follow.">
 </picture>
 
 ### Six fixes worth a look

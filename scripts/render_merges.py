@@ -37,77 +37,167 @@ def merged_counts(user):
     raise ValueError('Missing merges. Keep the previous skyline.')
 
 
-def skyline(counts, dark):
-    bg, ink, muted, grid = (('#0a1423', '#f4f8ff', '#adc0d6', '#233750') if dark else
-                            ('#f0f6fc', '#0c213a', '#3b526e', '#d3e0ec'))
-    groups = [
-        ('Microsoft', '#5ce7d4' if dark else '#006b62', '#79f3de', '#169f9c', '#0c606e'),
-        ('Apache', '#ffcc88' if dark else '#9a4906', '#ffdb98', '#ee9844', '#b35321'),
-        ('Other projects', '#bdb4ff' if dark else '#5741a9', '#c7bfff', '#8974e2', '#51449d'),
-    ]
-    buckets = [[], [], []]
-    for repo, count in sorted(counts.items()):
-        owner = repo.split('/')[0].lower()
-        index = {'microsoft': 0, 'apache': 1}.get(owner, 2)
-        buckets[index].append((repo, count))
+# The first two districts follow GitHub organizations. The others group projects by use.
+DISTRICTS = [
+    ('Microsoft', '#397df2', '#86baff', '#2657bc'),
+    ('Apache', '#ed8736', '#ffc589', '#b64a18'),
+    ('AI & ML', '#0dac90', '#65e5cf', '#087669'),
+    ('Dev tools', '#9360e8', '#c19cff', '#6b3aba'),
+    ('Apps & SDKs', '#e65d80', '#ff9bb3', '#b32e5a'),
+    ('Community', '#59829e', '#8abdda', '#355570'),
+]
+AI = {'jax-ml', 'nvidia', 'ray-project', 'vllm-project', 'headroomlabs-ai', 'cluely'}
+TOOLS = {'astral-sh', 'morluto', 'npm'}
+APPS = {'elevenlabs', 'python-ring-doorbell', 'getsentry', 'google-labs-code', 'filecoin-project'}
+LABELS = {
+    'microsoft/vscode-python-debugger': 'VS Code Python',
+    'apache/iceberg-python': 'PyIceberg',
+    'python-ring-doorbell/python-ring-doorbell': 'Ring Doorbell',
+    'elevenlabs/packages': 'ElevenLabs',
+    'getsentry/sentry-javascript': 'Sentry JS',
+    'microsoft/typespec': 'TypeSpec',
+    'google-labs-code/stitch-skills': 'Stitch skills',
+    'morluto/rea': 'rea',
+}
 
+
+def district(repo):
+    owner = repo.split('/')[0].lower()
+    for index, owners in enumerate(({'microsoft'}, {'apache'}, AI, TOOLS, APPS)):
+        if owner in owners:
+            return index
+    return 5
+
+
+def skyline(counts, dark):
+    bg, end, ink, muted, line, lamp, garden = (
+        ('#080e20', '#121d39', '#f2f6ff', '#adc0df', '#536990', '#fff4bc', '#1c805f') if dark else
+        ('#ffffff', '#ecf2ff', '#121f3a', '#425372', '#afc5e4', '#fffde7', '#27946a'))
+    buckets = [[] for _ in DISTRICTS]
+    for repo, n in sorted(counts.items(), key=lambda item: (-item[1], item[0])):
+        buckets[district(repo)].append((repo, n))
+    # Keep the three main avenues stable. New repositories can extend onto more blocks.
+    rows = []
+    for groups, capacity in [((0, 1), 7), ((2, 3), 9), ((4, 5), 6)]:
+        entries = [(i, repo, n) for i in groups for repo, n in buckets[i]]
+        rows.append(entries[:capacity])
+        for pos in range(capacity, len(entries), 9):
+            rows.append(entries[pos:pos+9])
+    height = 900 + 212*(len(rows)-3) + (42 if len(rows[-1]) > 5 else 0)
     total = sum(counts.values())
-    title = f'{total} merged pull requests across {len(counts)} external repositories'
-    detail = ', '.join(f'{escape(repo)}: {n}' for repo, n in sorted(counts.items()))
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="370" viewBox="0 0 1080 370" role="img" aria-labelledby="title desc">
-<title id="title">{title}</title><desc id="desc">{detail}</desc>
+    detail = ', '.join(f'{escape(k)}: {v}' for k, v in sorted(counts.items()))
+    parts = []
+    add = parts.append
+    add(f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="{height}" viewBox="0 0 1020 {height}" role="img" aria-labelledby="t d">
+<title id="t">{total} merged pull requests across {len(counts)} repositories</title>
+<desc id="d">{detail}</desc>
 <style>
-text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}
-.head{{font-size:32px;font-weight:700;letter-spacing:-.6px}}
-.legend{{font-size:22px;font-weight:600}}
-@media(max-width:560px){{.head{{font-size:42px}}.legend{{font-size:28px}}}}
+text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:{ink}}}
+.mono{{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:15px}}
+.kicker{{font-size:14px;font-weight:700;letter-spacing:3px;fill:{muted}}}
+.name{{font-size:18px;font-weight:500}}
+.avenue{{font-size:12px;font-weight:bold;letter-spacing:2px;fill:white;text-anchor:middle}}
+@media(max-width:560px){{.name{{font-size:21px}}.mono{{font-size:16px}}}}
 @media(prefers-reduced-motion:no-preference){{
-@keyframes rise{{from{{transform:scaleY(.02)}}to{{transform:scaleY(1)}}}}
-.tower{{animation:rise .7s cubic-bezier(.2,.8,.3,1) backwards}}
+@keyframes rise{{from{{transform:scaleY(.05)}}to{{transform:scaleY(1)}}}}
+.tower{{animation:rise 1.1s cubic-bezier(.17,.82,.32,1) backwards}}
+@keyframes blink{{0%,100%{{opacity:.4}}50%{{opacity:1}}}}
+.beacon{{animation:blink 3s ease-in-out infinite}}
+@keyframes pulse{{to{{stroke-dashoffset:-260}}}}
+.traffic{{animation:pulse 7s linear infinite}}
 }}
 </style>
-<rect width="1080" height="370" rx="24" fill="{bg}"/>
-<text x="40" y="56" class="head" fill="{ink}">{total} merged pull requests <tspan fill="{muted}"> / </tspan> {len(counts)} repositories</text>''']
-    for y in range(106, 280, 36):
-        svg.append(f'<path d="M40 {y}H1040" stroke="{grid}" stroke-dasharray="3 6"/>')
-
-    # Reserve enough space for the labels as the repository count grows.
-    weights = [len(b)**.75 for b in buckets]
-    widths = [minimum + 304*w/sum(weights) for minimum, w in zip((230, 186, 250), weights)]
-    left = 36
-    step = 170 / max(counts.values())
-    for i, ((label, color, roof, front, side), bucket, width) in enumerate(zip(groups, buckets, widths)):
-        svg.append(f'''<defs>
-<g id="level{i}">
-<path fill="{front}" d="M-20 -8L0 0V-27L-20 -35Z"/>
-<path fill="{side}" d="M20 -8L0 0V-27L20 -35Z"/>
-<path fill="none" stroke="{roof}" stroke-width="1.5" d="M-20 -8L0 0 20 -8"/>
-<path fill="none" stroke="{bg}" opacity=".5" stroke-width="10" stroke-dasharray="3 2" d="M-18 -21L-1 -14 18 -21"/>
-<path fill="none" stroke="{roof}" stroke-width="6" stroke-dasharray="3 12" d="M-18 -21L-1 -14 18 -21"/>
+<defs>
+<linearGradient id="bg" x2=".45" y2="1"><stop stop-color="{bg}"/><stop offset="1" stop-color="{end}"/></linearGradient>
+<pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.15" fill="{line}" opacity=".45"/><circle cx="24" cy="24" r=".9" fill="{line}" opacity=".35"/></pattern>
+<g id="tree">
+<ellipse cx="4" cy="0" rx="8" ry="3" fill="#1b3552" opacity=".22"/>
+<path d="M0 0v-14" stroke="#8d654b" stroke-width="2.7"/>
+<ellipse cy="-15" rx="7" ry="9" fill="{garden}"/><ellipse cx="-2" cy="-17" rx="5" ry="6.5" fill="#6ed590"/>
 </g>
-<g id="cap{i}">
-<path fill="{roof}" d="M-20 -8L0 -16 20 -8 0 0Z"/>
-<path fill="{front}" d="M-11 -8L0 -12 11 -8 0 -4Z"/>
-</g></defs>''')
-        center = left + width/2
-        n = sum(value for _, value in bucket)
-        svg.append(f'<text class="legend" text-anchor="middle" x="{center:.1f}" y="339" fill="{color}">{label} · {n}</text>')
-        svg.append(f'<path d="M{left:.1f} 302h{width:.1f}" stroke="{color}" stroke-width="2.5" opacity=".65"/>')
-        # Keep the tallest towers near the middle of each district.
-        ranked = sorted(bucket, key=lambda item: -item[1])
-        ordered = ranked[1::2][::-1] + ranked[::2]
-        pitch = min(65, width/max(1, len(bucket)))
-        sx = min(1.38, pitch/45)
-        for j, (repo, count) in enumerate(ordered):
-            x = center + (j - (len(bucket)-1)/2)*pitch
-            svg.append(f'<g transform="translate({x:.1f} 288) scale({sx:.3f} {step/27:.4f})"><title>{escape(repo)} · {count}</title>')
-            svg.append(f'<g class="tower" style="animation-delay:{x/2500:.3f}s">')
-            for level in range(count):
-                svg.append(f'<use xlink:href="#level{i}" y="{-27*level}"/>')
-            svg.append(f'<use xlink:href="#cap{i}" y="{-27*count}"/></g></g>')
-        left += width + 21
-    svg.append('</svg>')
-    return '\n'.join(svg) + '\n'
+<g id="light"><path d="M0 0v-19l5 -2" fill="none" stroke="{muted}" stroke-width="1.5"/><circle class="beacon" cx="5" cy="-21" r="3" fill="#ffb449"/></g>''')
+    for i, (name, main, tint, deep) in enumerate(DISTRICTS):
+        if not buckets[i]:
+            continue
+        window = lamp if dark else '#f0f7ff'
+        add(f'''<g id="floor{i}">
+<path d="M-22 -11L0 0V-19L-22 -30Z" fill="{main}"/>
+<path d="M0 0L22 -11V-30L0 -19Z" fill="{deep}"/>
+<path d="M-22 -11L0 0L22 -11" stroke="{tint}" stroke-width="1.4" fill="none"/>
+<g transform="skewY(26.565)" fill="{window}"><rect x="-19" y="-14" width="6" height="9" opacity=".83"/><rect x="-10" y="-14" width="6" height="9" opacity=".51"/></g>
+<g transform="skewY(-26.565)" fill="{window}"><rect x="4" y="-14" width="6" height="9" opacity=".45"/><rect x="13" y="-14" width="6" height="9" opacity=".78"/></g></g>
+<g id="roof{i}"><path d="M-22 -11L0 -22 22 -11 0 0Z" stroke="{tint}" fill="{tint}"/><path d="M-17 -11L0 -19.5 17 -11 0 -2.5Z" stroke="{main}" fill="none" opacity=".58"/></g>''')
+    add(f'''</defs>
+<rect x="1" y="1" width="1018" height="{height-2}" rx="22" fill="url(#bg)" stroke="{line}" stroke-opacity=".6"/>
+<rect x="2" y="2" width="1016" height="{height-4}" rx="22" fill="url(#dots)"/>
+<text x="40" y="49" class="kicker">OPEN SOURCE SKYLINE</text>
+<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">{total} merged PRs</text>
+<text x="40" y="138" font-size="23" style="fill:{muted}">across {len(counts)} repositories</text>''')
+    for i, bucket in enumerate(buckets):
+        if not bucket:
+            continue
+        name, main, tint, deep = DISTRICTS[i]
+        x, y = 40 + (i%2)*195, 181 + (i//2)*32
+        add(f'<rect x="{x}" y="{y-13}" width="13" height="13" rx="3" fill="{main}"/>')
+        add(f'<text x="{x+22}" y="{y}" class="name">{escape(name)} <tspan font-weight="bold" style="fill:{tint if dark else deep}">{sum(n for _, n in bucket)}</tspan></text>')
+
+    for row, entries in enumerate(rows):
+        # The avenue rises by half its horizontal length. Coordinates start at its high end.
+        x = 762 if row == 0 else 778
+        y = (164 if row == 0 else 399+(row-1)*212)
+        pitch = 80 if len(entries) > 8 else 86
+        centers = []
+        for j, (i, repo, n) in enumerate(entries):
+            if j and entries[j-1][0] != i:
+                x -= 16
+                y += 8
+            centers.append((x,y))
+            x -= pitch
+            y += pitch//2
+
+        for j, (i, repo, n) in enumerate(entries):
+            if j and entries[j-1][0] == i:
+                continue
+            size = sum(1 for item in entries[j:] if item[0] == i)
+            name, main, tint, deep = DISTRICTS[i]
+            x,y = centers[j]
+            run = pitch*size
+            road = '#253755' if dark else '#f8fbff'
+            add(f'''<g transform="translate({x} {y})">
+<path d="M0 -42l84 42 -{run} {run/2} -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
+<path d="M0 -42L84 0l-{run} {run/2} -84 -42Z" fill="{road}"/>
+<path d="M0 -42L84 0l-{run} {run/2} -84 -42Z" fill="{main}" opacity=".14" stroke="{tint}"/>
+<path d="M84 0l-{run} {run/2}v19l{run} -{run/2}Z" fill="{deep}"/>
+<path d="M{84-run} {run/2}l-84 -42v19l84 42Z" fill="{main}"/>
+<path d="M75 0l-{run-6} {(run-6)/2}" stroke="{main}" stroke-width="2.5" opacity=".62"/>
+<path class="traffic" d="M75 0l-{run-6} {(run-6)/2}" stroke="{lamp}" stroke-width="2.5" stroke-dasharray="15 245"/>''')
+            if size >= 2:
+                add(f'<text class="avenue" transform="translate({84-run/2} {run/4+14}) skewY(-26.565)">{escape(name.upper())}</text>')
+            add('</g>')
+
+        for j, (i, repo, n) in enumerate(entries):
+            x, y = centers[j]
+            name, main, tint, deep = DISTRICTS[i]
+            label = LABELS.get(repo, repo.split('/')[-1])
+            if len(label) > 14:
+                label = label[:13] + '…'
+            add(f'<g transform="translate({x} {y})"><title>{escape(repo)} · {n}</title>')
+            add('<path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>')
+            add(f'<use xlink:href="#{"tree" if j%3!=1 else "light"}" x="36" y="-18"/>')
+            scale = min(1, (115 if row == 0 or (row == 1 and j > 5) else 68)/(n*19))
+            add(f'<g transform="scale(1 {scale:.4f})"><g class="tower" style="animation-delay:{(len(entries)-j)*.07:.2f}s">')
+            for floor in range(n):
+                add(f'<use xlink:href="#floor{i}" y="{-19*floor}"/>')
+            add(f'<use xlink:href="#roof{i}" y="{-19*n}"/>')
+            if n >= 2:
+                add(f'''<g transform="translate(0 {-19*n-7})">
+<path d="M-9 -4.5v-6L0 -6v6Z" fill="{main}"/><path d="M0 0v-6l9 -4.5v6Z" fill="{deep}"/>
+<path d="M0 -6L-9 -10.5 0 -15 9 -10.5Z" fill="{tint}" stroke="{main}" stroke-width=".7"/></g>''')
+            add('</g></g>')
+            add(f'''<path d="M42 40l13 7" fill="none" stroke="{main}" stroke-width="2"/>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:{tint if dark else deep}">{n}</tspan> {escape(label)}</text></g>''')
+    add(f'<text x="981" y="{height-27}" text-anchor="end" font-size="17" style="fill:{muted}">1 building per repo · 1 floor per merged PR</text></svg>')
+    return '\n'.join(parts)+'\n'
 
 
 def render(user):
