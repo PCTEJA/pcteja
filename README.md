@@ -1,162 +1,79 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/teja-dark.svg">
+  <img src="assets/teja-light.svg" width="100%" alt="Teja P C · Software engineer working on machine learning and data systems">
+</picture>
 
-<img src="./assets/hero.svg" width="100%" alt="Teja P C — animated floating 3D code cube. Software engineering, AI, and a little bit of chaos." />
+### I fix bugs that show up after you hit Stop.
 
-### Software Engineer · GenAI & Data · Applied ML
+Two of my favorite fixes keep a PowerShell terminal open after debugging and turn a microphone off when a call ends.
 
-**Foot Locker intern** &nbsp; / &nbsp; **MS CS @ UNT** &nbsp; / &nbsp; **Previously TCS**
+I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **University of North Texas**. During my **Foot Locker** internship, I removed redundant address checks at checkout, a change projected to save **nearly $200K** in API costs. Before that, I built document extraction and pension data pipelines at **TCS**.
 
-<a href="https://www.linkedin.com/in/tejapc/"><img src="./assets/linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
-<a href="https://scholar.google.com/citations?user=mZGqviAAAAAJ&hl=en"><img src="./assets/scholar.svg" height="44" alt="Research on Google Scholar" /></a>
-<a href="https://tejapc.com/"><img src="./assets/portfolio.svg" height="44" alt="Explore my 3D portfolio" /></a>
-<a href="https://www.tejapc.com/gallery/tejacv.pdf"><img src="./assets/resume.svg" height="44" alt="Read my resume" /></a>
+[Portfolio](https://tejapc.com/) · [LinkedIn](https://www.linkedin.com/in/tejapc/) · [Google Scholar](https://scholar.google.com/citations?user=mZGqviAAAAAJ&hl=en) · [Email](mailto:pcteja2000@gmail.com)
 
-*I turn messy data into useful systems and coffee into suspiciously specific commits.*
+## Open source
 
-[![GitHub followers](https://img.shields.io/github/followers/PCTEJA?style=flat-square&label=FOLLOW%20THE%20BUILD&color=818cf8&labelColor=10182c&logo=github&logoColor=white)](https://github.com/PCTEJA?tab=followers)
+Each building represents a repository outside my account. Each floor is one [merged pull request](https://github.com/search?q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA&type=pullrequests).
 
-<a href="https://buymeacoffee.com/hanr"><img src="./assets/coffee.svg" height="54" alt="Buy Teja a coffee" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/merges-dark.svg">
+  <img src="profile/merges-light.svg" width="100%" alt="Merged pull requests grouped by Microsoft, Apache, and other projects. Links to individual pull requests follow.">
+</picture>
 
-</div>
+### Six fixes worth a look
 
-## 🌃 My commits grew buildings
-
-<div align="center">
-
-*An actual contribution skyline. The zoning committee is just me and a keyboard.*
-
-<a href="https://github.com/PCTEJA?tab=overview"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Animated 3D night skyline generated from PCTEJA's GitHub contribution calendar" /></a>
+- **[Microsoft debugpy #2096](https://github.com/microsoft/debugpy/pull/2096) · Keep the terminal alive after debugging.** When a Python program exited, PowerShell on Unix could lose access to the terminal. I restored control to the launcher when the program finished.
+- **[ElevenLabs #1207](https://github.com/elevenlabs/packages/pull/1207) · Release the microphone when a call ends.** Hanging up mid-switch could leave the new microphone active for about 30 seconds. The client now stops the audio track as soon as it detects the session has ended.
+- **[Apache Airflow #77290](https://github.com/apache/airflow/pull/77290) · Keep heartbeats running during log uploads.** In a test with 400 simulated uploads, Airflow's main loop stalled for 40 seconds. Moving uploads to a worker pool let the loop return almost immediately.
+- **[vLLM #70435](https://github.com/vllm-project/vllm/pull/70435) · Preserve precision across GPUs.** Rounding an intermediate value to BF16 distorted the combined attention output. Keeping it in FP32 brought the worst relative error in the reported test cases down from 2.5% to 0.3%.
+- **[Apache PyIceberg #4505](https://github.com/apache/iceberg-python/pull/4505) · Split oversized writes.** A large Arrow batch could land in a single file regardless of the configured target size. The writer now slices the batch without copying the underlying data.
+- **[Ruff #31803](https://github.com/astral-sh/ruff/pull/31803) · Keep async functions awaitable.** Ruff suggested replacing an async addition function with `operator.add`. That would give callers a number where they expected a coroutine. The rule now skips async functions.
 
 <details>
-<summary>☀️ Switch on the lights — another view of the same contributions</summary>
+<summary><b>38 merged pull requests, by repository</b></summary>
 
-<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated daytime 3D contribution chart for PCTEJA" />
+- apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376)
+- apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
+- apache/fineract · [#7194](https://github.com/apache/fineract/pull/7194)
+- apache/iceberg-python · [#4498](https://github.com/apache/iceberg-python/pull/4498) · [#4505](https://github.com/apache/iceberg-python/pull/4505) · [#4710](https://github.com/apache/iceberg-python/pull/4710)
+- astral-sh/ruff · [#31803](https://github.com/astral-sh/ruff/pull/31803)
+- cluely/unmodel · [#13](https://github.com/cluely/unmodel/pull/13)
+- elevenlabs/packages · [#1207](https://github.com/elevenlabs/packages/pull/1207) · [#1244](https://github.com/elevenlabs/packages/pull/1244)
+- filecoin-project/lotus · [#14046](https://github.com/filecoin-project/lotus/pull/14046)
+- getsentry/sentry-javascript · [#26798](https://github.com/getsentry/sentry-javascript/pull/26798)
+- google-labs-code/stitch-skills · [#113](https://github.com/google-labs-code/stitch-skills/pull/113)
+- headroomlabs-ai/headroom · [#4895](https://github.com/headroomlabs-ai/headroom/pull/4895) · [#4949](https://github.com/headroomlabs-ai/headroom/pull/4949)
+- jax-ml/jax · [#43357](https://github.com/jax-ml/jax/pull/43357)
+- microsoft/debugpy · [#2096](https://github.com/microsoft/debugpy/pull/2096) · [#2106](https://github.com/microsoft/debugpy/pull/2106)
+- microsoft/typespec · [#12780](https://github.com/microsoft/typespec/pull/12780)
+- microsoft/vscode-python-debugger · [#1145](https://github.com/microsoft/vscode-python-debugger/pull/1145) · [#1146](https://github.com/microsoft/vscode-python-debugger/pull/1146) · [#1147](https://github.com/microsoft/vscode-python-debugger/pull/1147) · [#1148](https://github.com/microsoft/vscode-python-debugger/pull/1148) · [#1149](https://github.com/microsoft/vscode-python-debugger/pull/1149) · [#1150](https://github.com/microsoft/vscode-python-debugger/pull/1150)
+- morluto/rea · [#19322](https://github.com/morluto/rea/pull/19322) · [#19323](https://github.com/morluto/rea/pull/19323) · [#19398](https://github.com/morluto/rea/pull/19398) · [#19401](https://github.com/morluto/rea/pull/19401) · [#19411](https://github.com/morluto/rea/pull/19411)
+- npm/pacote · [#536](https://github.com/npm/pacote/pull/536)
+- NVIDIA/AutoFA · [#39](https://github.com/NVIDIA/AutoFA/pull/39)
+- python-ring-doorbell/python-ring-doorbell · [#566](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/566) · [#567](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/567)
+- ray-project/ray · [#68155](https://github.com/ray-project/ray/pull/68155) · [#68790](https://github.com/ray-project/ray/pull/68790)
+- vllm-project/vllm · [#70435](https://github.com/vllm-project/vllm/pull/70435)
+
+[See all merged pull requests on GitHub →](https://github.com/search?q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA&type=pullrequests)
 
 </details>
 
-</div>
+## Projects
 
-## 📡 The GitHub telemetry
+**[CachePerch](https://github.com/PCTEJA/CachePerch)** · [CPU benchmarks](https://github.com/PCTEJA/CachePerch/blob/cacheperch/qwen3-cpu/docs/GITHUB-CPU-VALIDATION.md)<br>
+Run Qwen3-0.6B offline on an x86-64 CPU with the Colibri C engine. Both Linux builds completed a chat in a **1 GiB container** with networking disabled.
 
-<div align="center">
+**[PocketRoute Tiny](https://github.com/PCTEJA/PocketRoute-Tiny)** · [Working paper](https://github.com/PCTEJA/PocketRoute-Tiny/blob/main/RESEARCH.md)<br>
+Can a 4.4M-parameter model tell “move my appointment” from “I never asked you to move my appointment”? I tested when it should suggest a label and when it should defer. On a fresh challenge set, the refined model cut false accepts from **25 to 13 out of 48** unsupported requests.
 
-<img src="./profile/stats.svg" width="58%" alt="PCTEJA's GitHub statistics: stars, commits, pull requests, issues, and contributions" />
-<img src="./profile/languages.svg" width="40%" alt="Donut chart of languages in PCTEJA's public repositories" />
+**[ZHUDDLE](https://github.com/PCTEJA/zhuddle-python)** · [Try a Python lesson](https://zhuddle.com/)<br>
+A browser-based Python classroom with 56 coding missions. Students write code, get feedback, and export their work as notebooks without installing Python.
 
-<br>
+**[Solar Power Predictor](https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR)** · [Research paper](https://doi.org/10.1109/SIBIRCON48586.2019.8958063)<br>
+Forecasts tomorrow's solar generation from weather data and past meter readings. I tested the interface with data from a solar plant in southern Russia.
 
-<img src="./profile/streak.svg" width="100%" alt="Public contribution total, current streak, and longest streak within the displayed calendar window" />
+## Say hi
 
-<br>
+If you're hiring for a software engineering role or working on small models, Python tooling, or data infrastructure, I'd love to hear from you.
 
-<img src="./profile/activity.svg" width="100%" alt="PCTEJA's contribution activity over the last 90 days" />
-
-<sub>Refreshed daily from public GitHub data. Streaks use UTC and the displayed calendar window; language share reflects repository code, not proficiency.</sub>
-
-</div>
-
-### 🐍 The contribution grid has a tiny pest problem
-
-<div align="center">
-
-<img src="./profile/snake.svg" width="100%" alt="Animated purple snake eating PCTEJA's cyan contribution squares" />
-
-*It eats contribution squares. I eat merge conflicts. A balanced ecosystem.*
-
-</div>
-
-## 🧑‍🚀 The human behind the keyboard
-
-I’m **Teja P C**. I build across **full-stack software, production GenAI, and data engineering**. My favorite projects make something complicated feel simple—whether that’s document extraction, developer education, or a checkout that makes fewer unnecessary API calls.
-
-- 🛍️ **Now:** software engineering at **Foot Locker** and an **MS in Computer Science at UNT** (expected 2027).
-- 🧠 **Previously:** **5+ years of experience**, building data pipelines and LLM-powered document workflows.
-- ☀️ **Research side quest:** machine learning for solar-power forecasting.
-- 🧑‍🏫 **Teaching side quest:** helped **180+ students** learn Python, ML, and AI at UNT.
-
-> My favorite kind of AI magic comes with input validation, useful logs, and a rollback plan.
-
-## 🛠️ The workshop
-
-<div align="center">
-
-<a href="https://github.com/PCTEJA/intro_to_mcp"><img src="./assets/project-mcp.svg" width="49%" alt="MCP learning platform — explore the repository" /></a>
-<a href="https://github.com/PCTEJA/MCP-Prediction-Machine-Learning-Project"><img src="./assets/project-agents.svg" width="49%" alt="Machine learning for agent tool prediction — explore the repository" /></a>
-<br>
-<a href="https://github.com/PCTEJA/tejapc_3d_portfolio"><img src="./assets/project-portfolio.svg" width="49%" alt="3D animated portfolio — explore the repository" /></a>
-<a href="https://github.com/PCTEJA/SOLAR-POWER-PREDICTOR"><img src="./assets/project-solar.svg" width="49%" alt="Solar power predictor — explore the repository" /></a>
-
-**Try it live:** [MCP Learning Platform](https://intro-to-mcp.vercel.app/) · [3D Portfolio](https://tejapc.com/)
-
-*My portfolio has an extra dimension. My TODO list did not need one.*
-
-</div>
-
-## ⚙️ The toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,html,java,cpp,react,nodejs,express,threejs&theme=dark&perline=9" alt="Python, JavaScript, HTML, Java, C++, React, Node.js, Express, Three.js" />
-<br>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,mongodb,postgres,gcp,docker,kubernetes,git&theme=dark&perline=9" alt="PyTorch, scikit-learn, FastAPI, MongoDB, PostgreSQL, Google Cloud, Docker, Kubernetes, Git" />
-
-**AI:** OpenAI & Gemini APIs · OCR · structured outputs · prompt engineering<br>
-**Data:** SQL · ETL/ELT · Talend · data validation · event-driven pipelines
-
-</div>
-
-## ⚡ A few things that shipped
-
-<img src="./assets/impact.svg" width="100%" alt="Nearly $200K projected API cost savings at Foot Locker; 70% less manual data entry and 10M+ records processed at TCS" />
-
-<details>
-<summary><b>The receipts: experience, education & research</b></summary>
-
-### Engineering
-
-- **Foot Locker · Software Engineering Intern (Jun 2026–present):** full-stack checkout experiences, API development, regression automation, and nearly **$200K in projected API savings** from removing redundant address-validation calls.
-- **TCS · Cotality (2024–2025):** OCR + Gemini extraction pipelines cut manual data entry by **70%**. FastAPI services on Cloud Run reduced model-serving latency by **40%**.
-- **TCS · NOW: Pensions (2022–2024):** Python/SQL pipelines processed **10M+ records**; Talend migrations moved millions with **zero data loss**. CI/CD improvements shortened release cycles by **30%**.
-- **UNT · Graduate Teaching Assistant (Oct 2025–May 2026):** teaching and mentorship for **180+ students** in Python, ML, and AI.
-
-### Education & recognition
-
-- **MS Computer Science, University of North Texas** — expected June 2027; GPA **4.0/4.0**.
-- **B.Tech CSE, BIHER** — 2022; GPA **9.33/10.0**.
-- **TCS Best Team Member:** 2022 & 2024.
-- **1st place, Energy Track project competition:** Ural Federal University.
-- **Oracle Cloud Infrastructure 2023 Certified Application Integration Professional**.
-
-### Selected research
-
-- [The Industrial Methods to Improve the Day-Ahead Solar Forecasting](https://doi.org/10.3390/rs12203420)
-- [Prediction of Solar Power Generation Based on Random Forest Regressor Model](https://doi.org/10.1109/SIBIRCON48586.2019.8958063)
-- [Strategic Planning of Renewable Energy Implementation](https://doi.org/10.1109/ICSTCEE49637.2020.9277484)
-
-[More on Google Scholar →](https://scholar.google.com/citations?user=mZGqviAAAAAJ&hl=en)
-
-</details>
-
-## ☕ Keep the human runtime running
-
-<div align="center">
-
-<img src="./assets/coffee-banner.svg" width="100%" alt="The models have GPUs. I have a mug. We are both doing our best." />
-
-If something here helped you learn, build, or survive a debugging session:
-
-<a href="https://buymeacoffee.com/hanr"><img src="./assets/coffee.svg" height="54" alt="Buy Teja a coffee" /></a>
-
-**Coffee → curiosity → code → “one tiny fix” → another commit.**
-
-A star, a thoughtful issue, or a kind message is excellent fuel too. 💛
-
-[Email](mailto:pcteja2000@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tejapc/) · [LeetCode](https://leetcode.com/pc2827/) · [CodeChef](https://www.codechef.com/users/pcteja)
-
----
-
-*May your tests pass and your “quick fix” actually be quick.*
-
-<sub>Visual inspiration: [Sindre Sorhus](https://github.com/sindresorhus/sindresorhus) & [Abhishek Naidu](https://github.com/abhisheknaiidu/abhisheknaiidu). Built with [3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib), [snk](https://github.com/Platane/snk), [GitHub Readme Stats](https://github.com/stats-organization/github-readme-stats-action), and [Skill Icons](https://github.com/tandpfun/skill-icons).</sub>
-
-</div>
+[**pcteja2000@gmail.com**](mailto:pcteja2000@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tejapc/) · [Buy me a coffee](https://buymeacoffee.com/hanr)

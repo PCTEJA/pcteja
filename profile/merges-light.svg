@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="370" viewBox="0 0 1080 370" role="img" aria-labelledby="title desc">
+<title id="title">38 merged pull requests across 21 external repositories</title><desc id="desc">NVIDIA/AutoFA: 1, apache/airflow: 2, apache/beam: 1, apache/fineract: 1, apache/iceberg-python: 3, astral-sh/ruff: 1, cluely/unmodel: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 6, morluto/rea: 5, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, vllm-project/vllm: 1</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.head{font-size:32px;font-weight:700;letter-spacing:-.6px}
+.legend{font-size:22px;font-weight:600}
+@media(max-width:560px){.head{font-size:42px}.legend{font-size:28px}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes rise{from{transform:scaleY(.02)}to{transform:scaleY(1)}}
+.tower{animation:rise .7s cubic-bezier(.2,.8,.3,1) backwards}
+}
+</style>
+<rect width="1080" height="370" rx="24" fill="#f0f6fc"/>
+<text x="40" y="56" class="head" fill="#0c213a">38 merged pull requests <tspan fill="#3b526e"> / </tspan> 21 repositories</text>
+<path d="M40 106H1040" stroke="#d3e0ec" stroke-dasharray="3 6"/>
+<path d="M40 142H1040" stroke="#d3e0ec" stroke-dasharray="3 6"/>
+<path d="M40 178H1040" stroke="#d3e0ec" stroke-dasharray="3 6"/>
+<path d="M40 214H1040" stroke="#d3e0ec" stroke-dasharray="3 6"/>
+<path d="M40 250H1040" stroke="#d3e0ec" stroke-dasharray="3 6"/>
+<defs>
+<g id="level0">
+<path fill="#169f9c" d="M-20 -8L0 0V-27L-20 -35Z"/>
+<path fill="#0c606e" d="M20 -8L0 0V-27L20 -35Z"/>
+<path fill="none" stroke="#79f3de" stroke-width="1.5" d="M-20 -8L0 0 20 -8"/>
+<path fill="none" stroke="#f0f6fc" opacity=".5" stroke-width="10" stroke-dasharray="3 2" d="M-18 -21L-1 -14 18 -21"/>
+<path fill="none" stroke="#79f3de" stroke-width="6" stroke-dasharray="3 12" d="M-18 -21L-1 -14 18 -21"/>
+</g>
+<g id="cap0">
+<path fill="#79f3de" d="M-20 -8L0 -16 20 -8 0 0Z"/>
+<path fill="#169f9c" d="M-11 -8L0 -12 11 -8 0 -4Z"/>
+</g></defs>
+<text class="legend" text-anchor="middle" x="179.1" y="339" fill="#006b62">Microsoft · 9</text>
+<path d="M36.0 302h286.1" stroke="#006b62" stroke-width="2.5" opacity=".65"/>
+<g transform="translate(114.1 288) scale(1.380 1.0494)"><title>microsoft/debugpy · 2</title>
+<g class="tower" style="animation-delay:0.046s">
+<use xlink:href="#level0" y="0"/>
+<use xlink:href="#level0" y="-27"/>
+<use xlink:href="#cap0" y="-54"/></g></g>
+<g transform="translate(179.1 288) scale(1.380 1.0494)"><title>microsoft/vscode-python-debugger · 6</title>
+<g class="tower" style="animation-delay:0.072s">
+<use xlink:href="#level0" y="0"/>
+<use xlink:href="#level0" y="-27"/>
+<use xlink:href="#level0" y="-54"/>
+<use xlink:href="#level0" y="-81"/>
+<use xlink:href="#level0" y="-108"/>
+<use xlink:href="#level0" y="-135"/>
+<use xlink:href="#cap0" y="-162"/></g></g>
+<g transform="translate(244.1 288) scale(1.380 1.0494)"><title>microsoft/typespec · 1</title>
+<g class="tower" style="animation-delay:0.098s">
+<use xlink:href="#level0" y="0"/>
+<use xlink:href="#cap0" y="-27"/></g></g>
+<defs>
+<g id="level1">
+<path fill="#ee9844" d="M-20 -8L0 0V-27L-20 -35Z"/>
+<path fill="#b35321" d="M20 -8L0 0V-27L20 -35Z"/>
+<path fill="none" stroke="#ffdb98" stroke-width="1.5" d="M-20 -8L0 0 20 -8"/>
+<path fill="none" stroke="#f0f6fc" opacity=".5" stroke-width="10" stroke-dasharray="3 2" d="M-18 -21L-1 -14 18 -21"/>
+<path fill="none" stroke="#ffdb98" stroke-width="6" stroke-dasharray="3 12" d="M-18 -21L-1 -14 18 -21"/>
+</g>
+<g id="cap1">
+<path fill="#ffdb98" d="M-20 -8L0 -16 20 -8 0 0Z"/>
+<path fill="#ee9844" d="M-11 -8L0 -12 11 -8 0 -4Z"/>
+</g></defs>
+<text class="legend" text-anchor="middle" x="471.0" y="339" fill="#9a4906">Apache · 7</text>
+<path d="M343.1 302h255.6" stroke="#9a4906" stroke-width="2.5" opacity=".65"/>
+<g transform="translate(375.1 288) scale(1.380 1.0494)"><title>apache/fineract · 1</title>
+<g class="tower" style="animation-delay:0.150s">
+<use xlink:href="#level1" y="0"/>
+<use xlink:href="#cap1" y="-27"/></g></g>
+<g transform="translate(439.0 288) scale(1.380 1.0494)"><title>apache/airflow · 2</title>
+<g class="tower" style="animation-delay:0.176s">
+<use xlink:href="#level1" y="0"/>
+<use xlink:href="#level1" y="-27"/>
+<use xlink:href="#cap1" y="-54"/></g></g>
+<g transform="translate(502.9 288) scale(1.380 1.0494)"><title>apache/iceberg-python · 3</title>
+<g class="tower" style="animation-delay:0.201s">
+<use xlink:href="#level1" y="0"/>
+<use xlink:href="#level1" y="-27"/>
+<use xlink:href="#level1" y="-54"/>
+<use xlink:href="#cap1" y="-81"/></g></g>
+<g transform="translate(566.8 288) scale(1.380 1.0494)"><title>apache/beam · 1</title>
+<g class="tower" style="animation-delay:0.227s">
+<use xlink:href="#level1" y="0"/>
+<use xlink:href="#cap1" y="-27"/></g></g>
+<defs>
+<g id="level2">
+<path fill="#8974e2" d="M-20 -8L0 0V-27L-20 -35Z"/>
+<path fill="#51449d" d="M20 -8L0 0V-27L20 -35Z"/>
+<path fill="none" stroke="#c7bfff" stroke-width="1.5" d="M-20 -8L0 0 20 -8"/>
+<path fill="none" stroke="#f0f6fc" opacity=".5" stroke-width="10" stroke-dasharray="3 2" d="M-18 -21L-1 -14 18 -21"/>
+<path fill="none" stroke="#c7bfff" stroke-width="6" stroke-dasharray="3 12" d="M-18 -21L-1 -14 18 -21"/>
+</g>
+<g id="cap2">
+<path fill="#c7bfff" d="M-20 -8L0 -16 20 -8 0 0Z"/>
+<path fill="#8974e2" d="M-11 -8L0 -12 11 -8 0 -4Z"/>
+</g></defs>
+<text class="legend" text-anchor="middle" x="833.9" y="339" fill="#5741a9">Other projects · 22</text>
+<path d="M619.8 302h428.2" stroke="#5741a9" stroke-width="2.5" opacity=".65"/>
+<g transform="translate(635.1 288) scale(0.680 1.0494)"><title>vllm-project/vllm · 1</title>
+<g class="tower" style="animation-delay:0.254s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(665.7 288) scale(0.680 1.0494)"><title>jax-ml/jax · 1</title>
+<g class="tower" style="animation-delay:0.266s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(696.2 288) scale(0.680 1.0494)"><title>getsentry/sentry-javascript · 1</title>
+<g class="tower" style="animation-delay:0.278s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(726.8 288) scale(0.680 1.0494)"><title>cluely/unmodel · 1</title>
+<g class="tower" style="animation-delay:0.291s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(757.4 288) scale(0.680 1.0494)"><title>NVIDIA/AutoFA · 1</title>
+<g class="tower" style="animation-delay:0.303s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(788.0 288) scale(0.680 1.0494)"><title>python-ring-doorbell/python-ring-doorbell · 2</title>
+<g class="tower" style="animation-delay:0.315s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#level2" y="-27"/>
+<use xlink:href="#cap2" y="-54"/></g></g>
+<g transform="translate(818.6 288) scale(0.680 1.0494)"><title>elevenlabs/packages · 2</title>
+<g class="tower" style="animation-delay:0.327s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#level2" y="-27"/>
+<use xlink:href="#cap2" y="-54"/></g></g>
+<g transform="translate(849.2 288) scale(0.680 1.0494)"><title>morluto/rea · 5</title>
+<g class="tower" style="animation-delay:0.340s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#level2" y="-27"/>
+<use xlink:href="#level2" y="-54"/>
+<use xlink:href="#level2" y="-81"/>
+<use xlink:href="#level2" y="-108"/>
+<use xlink:href="#cap2" y="-135"/></g></g>
+<g transform="translate(879.8 288) scale(0.680 1.0494)"><title>headroomlabs-ai/headroom · 2</title>
+<g class="tower" style="animation-delay:0.352s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#level2" y="-27"/>
+<use xlink:href="#cap2" y="-54"/></g></g>
+<g transform="translate(910.4 288) scale(0.680 1.0494)"><title>ray-project/ray · 2</title>
+<g class="tower" style="animation-delay:0.364s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#level2" y="-27"/>
+<use xlink:href="#cap2" y="-54"/></g></g>
+<g transform="translate(940.9 288) scale(0.680 1.0494)"><title>astral-sh/ruff · 1</title>
+<g class="tower" style="animation-delay:0.376s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(971.5 288) scale(0.680 1.0494)"><title>filecoin-project/lotus · 1</title>
+<g class="tower" style="animation-delay:0.389s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(1002.1 288) scale(0.680 1.0494)"><title>google-labs-code/stitch-skills · 1</title>
+<g class="tower" style="animation-delay:0.401s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+<g transform="translate(1032.7 288) scale(0.680 1.0494)"><title>npm/pacote · 1</title>
+<g class="tower" style="animation-delay:0.413s">
+<use xlink:href="#level2" y="0"/>
+<use xlink:href="#cap2" y="-27"/></g></g>
+</svg>

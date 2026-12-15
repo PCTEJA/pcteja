@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import urllib.request
 
+import render_merges
+
 USER = os.environ.get('PROFILE_USER', 'PCTEJA')
 QUERY = '''query($login: String!) {
   user(login: $login) {
@@ -89,3 +91,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+    try:
+        render_merges.render(USER)
+    except (OSError, ValueError, KeyError) as error:
+        print(f'::warning::Keeping the last merge skyline. {error}')
