@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/teja-dark.svg?v=2">
-  <img src="assets/teja-light.svg?v=2" width="100%" alt="Teja P C · Software engineer working on machine learning and data systems · UNT, Foot Locker and TCS">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg">
+  <img src="assets/orbit-light.svg" width="100%" alt="Teja P C · Software engineer working on machine learning and data systems · UNT, Foot Locker and TCS">
 </picture>
 
 ### I fix bugs that show up after you hit Stop.
@@ -16,8 +16,8 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 Each building represents a repository outside my account. Each floor is one [merged pull request](https://github.com/search?q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA&type=pullrequests).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/merges-dark.svg?v=2">
-  <img src="profile/merges-light.svg?v=2" width="100%" alt="Isometric city of merged pull requests grouped by Microsoft, Apache, AI and ML, developer tools, and apps and SDKs. Links to individual pull requests follow.">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
+  <img src="profile/city-light.svg" width="100%" alt="Isometric city of merged pull requests grouped by Microsoft, Apache, AI and ML, developer tools, and apps and SDKs. Links to individual pull requests follow.">
 </picture>
 
 ### Six fixes worth a look

@@ -203,7 +203,7 @@ text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;f
 def render(user):
     counts = merged_counts(user)
     for theme in ('light', 'dark'):
-        Path(f'profile/merges-{theme}.svg').write_text(skyline(counts, theme == 'dark'), encoding='utf-8')
+        Path(f'profile/city-{theme}.svg').write_text(skyline(counts, theme == 'dark'), encoding='utf-8')
 
 
 if __name__ == '__main__':
