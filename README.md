@@ -14,11 +14,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[38 merged pull requests across 21 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**apache/fineract #7194**](https://github.com/apache/fineract/pull/7194)
+**[43 merged pull requests across 21 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**apache/iceberg-python #4815**](https://github.com/apache/iceberg-python/pull/4815)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="38 merged pull requests across 21 repositories. One floor per merge. Latest merge in apache/fineract.">
+  <img src="profile/city-light.svg" width="100%" alt="43 merged pull requests across 21 repositories. One floor per merge. Latest merge in apache/iceberg-python.">
 </picture>
 <!-- skyline:end -->
 
@@ -37,13 +37,13 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 <!-- merges:start -->
 <details>
-<summary><b>38 merged pull requests across 21 repositories</b></summary>
+<summary><b>43 merged pull requests across 21 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
 - apache/fineract · [#7194](https://github.com/apache/fineract/pull/7194)
-- apache/iceberg-python · [#4498](https://github.com/apache/iceberg-python/pull/4498) · [#4505](https://github.com/apache/iceberg-python/pull/4505) · [#4710](https://github.com/apache/iceberg-python/pull/4710)
-- astral-sh/ruff · [#31803](https://github.com/astral-sh/ruff/pull/31803)
+- apache/iceberg-python · [#4498](https://github.com/apache/iceberg-python/pull/4498) · [#4505](https://github.com/apache/iceberg-python/pull/4505) · [#4710](https://github.com/apache/iceberg-python/pull/4710) · [#4815](https://github.com/apache/iceberg-python/pull/4815)
+- astral-sh/ruff · [#31803](https://github.com/astral-sh/ruff/pull/31803) · [#31841](https://github.com/astral-sh/ruff/pull/31841) · [#31844](https://github.com/astral-sh/ruff/pull/31844)
 - cluely/unmodel · [#13](https://github.com/cluely/unmodel/pull/13)
 - elevenlabs/packages · [#1207](https://github.com/elevenlabs/packages/pull/1207) · [#1244](https://github.com/elevenlabs/packages/pull/1244)
 - filecoin-project/lotus · [#14046](https://github.com/filecoin-project/lotus/pull/14046)
@@ -54,7 +54,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - microsoft/debugpy · [#2096](https://github.com/microsoft/debugpy/pull/2096) · [#2106](https://github.com/microsoft/debugpy/pull/2106)
 - microsoft/typespec · [#12780](https://github.com/microsoft/typespec/pull/12780)
 - microsoft/vscode-python-debugger · [#1145](https://github.com/microsoft/vscode-python-debugger/pull/1145) · [#1146](https://github.com/microsoft/vscode-python-debugger/pull/1146) · [#1147](https://github.com/microsoft/vscode-python-debugger/pull/1147) · [#1148](https://github.com/microsoft/vscode-python-debugger/pull/1148) · [#1149](https://github.com/microsoft/vscode-python-debugger/pull/1149) · [#1150](https://github.com/microsoft/vscode-python-debugger/pull/1150)
-- morluto/rea · [#19322](https://github.com/morluto/rea/pull/19322) · [#19323](https://github.com/morluto/rea/pull/19323) · [#19398](https://github.com/morluto/rea/pull/19398) · [#19401](https://github.com/morluto/rea/pull/19401) · [#19411](https://github.com/morluto/rea/pull/19411)
+- morluto/rea · [#19322](https://github.com/morluto/rea/pull/19322) · [#19323](https://github.com/morluto/rea/pull/19323) · [#19398](https://github.com/morluto/rea/pull/19398) · [#19401](https://github.com/morluto/rea/pull/19401) · [#19411](https://github.com/morluto/rea/pull/19411) · [#19528](https://github.com/morluto/rea/pull/19528) · [#19530](https://github.com/morluto/rea/pull/19530)
 - npm/pacote · [#536](https://github.com/npm/pacote/pull/536)
 - NVIDIA/AutoFA · [#39](https://github.com/NVIDIA/AutoFA/pull/39)
 - python-ring-doorbell/python-ring-doorbell · [#566](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/566) · [#567](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/567)
