@@ -14,11 +14,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[74 merged pull requests across 22 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**morluto/rea #22083**](https://github.com/morluto/rea/pull/22083)
+**[75 merged pull requests across 23 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**scipy/scipy #27215**](https://github.com/scipy/scipy/pull/27215)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="74 merged pull requests across 22 repositories. One floor per merge. Latest merge in morluto/rea.">
+  <img src="profile/city-light.svg" width="100%" alt="75 merged pull requests across 23 repositories. One floor per merge. Latest merge in scipy/scipy.">
 </picture>
 <!-- skyline:end -->
 
@@ -37,7 +37,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 <!-- merges:start -->
 <details>
-<summary><b>74 merged pull requests across 22 repositories</b></summary>
+<summary><b>75 merged pull requests across 23 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -60,6 +60,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - NVIDIA/AutoFA · [#38](https://github.com/NVIDIA/AutoFA/pull/38) · [#39](https://github.com/NVIDIA/AutoFA/pull/39) · [#55](https://github.com/NVIDIA/AutoFA/pull/55)
 - python-ring-doorbell/python-ring-doorbell · [#566](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/566) · [#567](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/567)
 - ray-project/ray · [#68155](https://github.com/ray-project/ray/pull/68155) · [#68790](https://github.com/ray-project/ray/pull/68790)
+- scipy/scipy · [#27215](https://github.com/scipy/scipy/pull/27215)
 - vllm-project/vllm · [#70435](https://github.com/vllm-project/vllm/pull/70435)
 
 [See all merged pull requests on GitHub →](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)
