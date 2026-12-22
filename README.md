@@ -14,11 +14,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[76 merged pull requests across 23 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**apache/airflow #77533**](https://github.com/apache/airflow/pull/77533)
+**[77 merged pull requests across 24 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**googleapis/google-cloud-python #19474**](https://github.com/googleapis/google-cloud-python/pull/19474)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="76 merged pull requests across 23 repositories. One floor per merge. Latest merge in apache/airflow.">
+  <img src="profile/city-light.svg" width="100%" alt="77 merged pull requests across 24 repositories. One floor per merge. Latest merge in googleapis/google-cloud-python.">
 </picture>
 <!-- skyline:end -->
 
@@ -37,7 +37,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 <!-- merges:start -->
 <details>
-<summary><b>76 merged pull requests across 23 repositories</b></summary>
+<summary><b>77 merged pull requests across 24 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376) · [#77533](https://github.com/apache/airflow/pull/77533)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -50,6 +50,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - filecoin-project/lotus · [#14046](https://github.com/filecoin-project/lotus/pull/14046)
 - getsentry/sentry-javascript · [#26798](https://github.com/getsentry/sentry-javascript/pull/26798)
 - google-labs-code/stitch-skills · [#113](https://github.com/google-labs-code/stitch-skills/pull/113)
+- googleapis/google-cloud-python · [#19474](https://github.com/googleapis/google-cloud-python/pull/19474)
 - headroomlabs-ai/headroom · [#4895](https://github.com/headroomlabs-ai/headroom/pull/4895) · [#4949](https://github.com/headroomlabs-ai/headroom/pull/4949)
 - jax-ml/jax · [#43357](https://github.com/jax-ml/jax/pull/43357)
 - microsoft/debugpy · [#2096](https://github.com/microsoft/debugpy/pull/2096) · [#2106](https://github.com/microsoft/debugpy/pull/2106)

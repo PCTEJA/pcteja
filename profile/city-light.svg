@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="1112" viewBox="0 0 1020 1112" role="img" aria-labelledby="t d">
-<title id="t">76 merged pull requests across 23 repositories</title>
-<desc id="d">NVIDIA/AutoFA: 3, apache/airflow: 3, apache/beam: 1, apache/fineract: 7, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 27, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
+<title id="t">77 merged pull requests across 24 repositories</title>
+<desc id="d">NVIDIA/AutoFA: 3, apache/airflow: 3, apache/beam: 1, apache/fineract: 7, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 1, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 27, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#121f3a}
 .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:15px}
@@ -72,8 +72,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <rect x="1" y="1" width="1018" height="1110" rx="22" fill="url(#bg)" stroke="#afc5e4" stroke-opacity=".6"/>
 <rect x="2" y="2" width="1016" height="1108" rx="22" fill="url(#dots)"/>
 <text x="40" y="49" class="kicker">OPEN SOURCE SKYLINE</text>
-<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">76 merged PRs</text>
-<text x="40" y="138" font-size="23" style="fill:#425372">across 23 repositories</text>
+<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">77 merged PRs</text>
+<text x="40" y="138" font-size="23" style="fill:#425372">across 24 repositories</text>
 <rect x="40" y="168" width="13" height="13" rx="3" fill="#397df2"/>
 <text x="62" y="181" class="name">Microsoft <tspan font-weight="bold" style="fill:#2657bc">10</tspan></text>
 <rect x="235" y="168" width="13" height="13" rx="3" fill="#ed8736"/>
@@ -85,10 +85,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <rect x="40" y="232" width="13" height="13" rx="3" fill="#e65d80"/>
 <text x="62" y="245" class="name">Apps &amp; SDKs <tspan font-weight="bold" style="fill:#b32e5a">7</tspan></text>
 <rect x="235" y="232" width="13" height="13" rx="3" fill="#59829e"/>
-<text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#355570">2</tspan></text>
+<text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#355570">3</tspan></text>
 <g transform="translate(47 277)">
 <circle r="6" fill="#b35600"/><circle class="beacon" r="10" fill="none" stroke="#b35600" stroke-width="1.5"/>
-<text x="16" y="6" font-size="17" font-weight="600" style="fill:#b35600">Latest merge · #77533</text></g>
+<text x="16" y="6" font-size="17" font-weight="600" style="fill:#b35600">Latest merge · #19474</text></g>
 <g transform="translate(762 164)">
 <path d="M0 -42l84 42 -258 129.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#f8fbff"/>
@@ -195,11 +195,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path d="M-9 -4.5v-6L0 -6v6Z" fill="#ed8736"/><path d="M0 0v-6l9 -4.5v6Z" fill="#b64a18"/>
 <path d="M0 -6L-9 -10.5 0 -15 9 -10.5Z" fill="#ffc589" stroke="#ed8736" stroke-width=".7"/></g>
 </g></g>
-<g transform="translate(0 -79.00)">
-<path d="M0 0V-11" stroke="#b35600" stroke-width="2"/>
-<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
-<circle class="beacon" cy="-12" r="11" fill="none" stroke="#b35600" stroke-width="2.5"/>
-</g>
 <path d="M42 40l13 7" fill="none" stroke="#ed8736" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b64a18">3</tspan> airflow</text></g>
 <g transform="translate(230 430)"><title>apache/beam · 1</title>
@@ -441,17 +436,32 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> dagster</text></g>
 <g transform="translate(778 823)">
-<path d="M0 -42l84 42 -86 43.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
-<path d="M0 -42L84 0l-86 43.0 -84 -42Z" fill="#f8fbff"/>
-<path d="M0 -42L84 0l-86 43.0 -84 -42Z" fill="#59829e" opacity=".14" stroke="#8abdda"/>
-<path d="M84 0l-86 43.0v19l86 -43.0Z" fill="#355570"/>
-<path d="M-2 43.0l-84 -42v19l84 42Z" fill="#59829e"/>
-<path d="M75 0l-80 40.0" stroke="#59829e" stroke-width="2.5" opacity=".62"/>
-<path class="traffic" d="M75 0l-80 40.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
+<path d="M0 -42l84 42 -172 86.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
+<path d="M0 -42L84 0l-172 86.0 -84 -42Z" fill="#f8fbff"/>
+<path d="M0 -42L84 0l-172 86.0 -84 -42Z" fill="#59829e" opacity=".14" stroke="#8abdda"/>
+<path d="M84 0l-172 86.0v19l172 -86.0Z" fill="#355570"/>
+<path d="M-88 86.0l-84 -42v19l84 42Z" fill="#59829e"/>
+<path d="M75 0l-166 83.0" stroke="#59829e" stroke-width="2.5" opacity=".62"/>
+<path class="traffic" d="M75 0l-166 83.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
+<text class="avenue" transform="translate(-2.0 57.0) skewY(-26.565)">COMMUNITY</text>
 </g>
-<g transform="translate(778 823)"><title>scipy/scipy · 1</title>
+<g transform="translate(778 823)"><title>googleapis/google-cloud-python · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
+<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
+<use xlink:href="#floor5" y="0"/>
+<use xlink:href="#roof5" y="-19"/>
+</g></g>
+<g transform="translate(0 -35.00)">
+<path d="M0 0V-11" stroke="#b35600" stroke-width="2"/>
+<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
+<circle class="beacon" cy="-12" r="11" fill="none" stroke="#b35600" stroke-width="2.5"/>
+</g>
+<path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> google-cloud-…</text></g>
+<g transform="translate(692 866)"><title>scipy/scipy · 1</title>
+<path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
+<use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
 <use xlink:href="#floor5" y="0"/>
 <use xlink:href="#roof5" y="-19"/>
