@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="1112" viewBox="0 0 1020 1112" role="img" aria-labelledby="t d">
-<title id="t">82 merged pull requests across 25 repositories</title>
-<desc id="d">NVIDIA/AutoFA: 3, ProjectMorrow/cordon: 1, apache/airflow: 3, apache/beam: 1, apache/fineract: 7, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 1, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 31, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="1324" viewBox="0 0 1020 1324" role="img" aria-labelledby="t d">
+<title id="t">84 merged pull requests across 26 repositories</title>
+<desc id="d">NVIDIA/AutoFA: 3, ProjectMorrow/cordon: 1, apache/airflow: 3, apache/beam: 1, apache/fineract: 7, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/PyRIT: 1, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 31, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#121f3a}
 .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:15px}
@@ -69,13 +69,13 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <g transform="skewY(-26.565)" fill="#f0f7ff"><rect x="4" y="-14" width="6" height="9" opacity=".45"/><rect x="13" y="-14" width="6" height="9" opacity=".78"/></g></g>
 <g id="roof5"><path d="M-22 -11L0 -22 22 -11 0 0Z" stroke="#8abdda" fill="#8abdda"/><path d="M-17 -11L0 -19.5 17 -11 0 -2.5Z" stroke="#59829e" fill="none" opacity=".58"/></g>
 </defs>
-<rect x="1" y="1" width="1018" height="1110" rx="22" fill="url(#bg)" stroke="#afc5e4" stroke-opacity=".6"/>
-<rect x="2" y="2" width="1016" height="1108" rx="22" fill="url(#dots)"/>
+<rect x="1" y="1" width="1018" height="1322" rx="22" fill="url(#bg)" stroke="#afc5e4" stroke-opacity=".6"/>
+<rect x="2" y="2" width="1016" height="1320" rx="22" fill="url(#dots)"/>
 <text x="40" y="49" class="kicker">OPEN SOURCE SKYLINE</text>
-<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">82 merged PRs</text>
-<text x="40" y="138" font-size="23" style="fill:#425372">across 25 repositories</text>
+<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">84 merged PRs</text>
+<text x="40" y="138" font-size="23" style="fill:#425372">across 26 repositories</text>
 <rect x="40" y="168" width="13" height="13" rx="3" fill="#397df2"/>
-<text x="62" y="181" class="name">Microsoft <tspan font-weight="bold" style="fill:#2657bc">10</tspan></text>
+<text x="62" y="181" class="name">Microsoft <tspan font-weight="bold" style="fill:#2657bc">11</tspan></text>
 <rect x="235" y="168" width="13" height="13" rx="3" fill="#ed8736"/>
 <text x="257" y="181" class="name">Apache <tspan font-weight="bold" style="fill:#b64a18">16</tspan></text>
 <rect x="40" y="200" width="13" height="13" rx="3" fill="#0dac90"/>
@@ -85,29 +85,29 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <rect x="40" y="232" width="13" height="13" rx="3" fill="#e65d80"/>
 <text x="62" y="245" class="name">Apps &amp; SDKs <tspan font-weight="bold" style="fill:#b32e5a">7</tspan></text>
 <rect x="235" y="232" width="13" height="13" rx="3" fill="#59829e"/>
-<text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#355570">4</tspan></text>
+<text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#355570">5</tspan></text>
 <g transform="translate(47 277)">
 <circle r="6" fill="#b35600"/><circle class="beacon" r="10" fill="none" stroke="#b35600" stroke-width="1.5"/>
-<text x="16" y="6" font-size="17" font-weight="600" style="fill:#b35600">Latest merge · #102</text></g>
+<text x="16" y="6" font-size="17" font-weight="600" style="fill:#b35600">Latest merge · #5199</text></g>
 <g transform="translate(762 164)">
-<path d="M0 -42l84 42 -258 129.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
-<path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#f8fbff"/>
-<path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#397df2" opacity=".14" stroke="#86baff"/>
-<path d="M84 0l-258 129.0v19l258 -129.0Z" fill="#2657bc"/>
-<path d="M-174 129.0l-84 -42v19l84 42Z" fill="#397df2"/>
-<path d="M75 0l-252 126.0" stroke="#397df2" stroke-width="2.5" opacity=".62"/>
-<path class="traffic" d="M75 0l-252 126.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
-<text class="avenue" transform="translate(-45.0 78.5) skewY(-26.565)">MICROSOFT</text>
-</g>
-<g transform="translate(488 301)">
 <path d="M0 -42l84 42 -344 172.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-344 172.0 -84 -42Z" fill="#f8fbff"/>
-<path d="M0 -42L84 0l-344 172.0 -84 -42Z" fill="#ed8736" opacity=".14" stroke="#ffc589"/>
-<path d="M84 0l-344 172.0v19l344 -172.0Z" fill="#b64a18"/>
-<path d="M-260 172.0l-84 -42v19l84 42Z" fill="#ed8736"/>
-<path d="M75 0l-338 169.0" stroke="#ed8736" stroke-width="2.5" opacity=".62"/>
+<path d="M0 -42L84 0l-344 172.0 -84 -42Z" fill="#397df2" opacity=".14" stroke="#86baff"/>
+<path d="M84 0l-344 172.0v19l344 -172.0Z" fill="#2657bc"/>
+<path d="M-260 172.0l-84 -42v19l84 42Z" fill="#397df2"/>
+<path d="M75 0l-338 169.0" stroke="#397df2" stroke-width="2.5" opacity=".62"/>
 <path class="traffic" d="M75 0l-338 169.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
-<text class="avenue" transform="translate(-88.0 100.0) skewY(-26.565)">APACHE</text>
+<text class="avenue" transform="translate(-88.0 100.0) skewY(-26.565)">MICROSOFT</text>
+</g>
+<g transform="translate(402 344)">
+<path d="M0 -42l84 42 -258 129.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
+<path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#f8fbff"/>
+<path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#ed8736" opacity=".14" stroke="#ffc589"/>
+<path d="M84 0l-258 129.0v19l258 -129.0Z" fill="#b64a18"/>
+<path d="M-174 129.0l-84 -42v19l84 42Z" fill="#ed8736"/>
+<path d="M75 0l-252 126.0" stroke="#ed8736" stroke-width="2.5" opacity=".62"/>
+<path class="traffic" d="M75 0l-252 126.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
+<text class="avenue" transform="translate(-45.0 78.5) skewY(-26.565)">APACHE</text>
 </g>
 <g transform="translate(762 164)"><title>microsoft/vscode-python-debugger · 7</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
@@ -140,19 +140,33 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#397df2" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#2657bc">2</tspan> debugpy</text></g>
-<g transform="translate(590 250)"><title>microsoft/typespec · 1</title>
+<g transform="translate(590 250)"><title>microsoft/PyRIT · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.35s">
 <use xlink:href="#floor0" y="0"/>
 <use xlink:href="#roof0" y="-19"/>
 </g></g>
+<g transform="translate(0 -35.00)">
+<path d="M0 0V-11" stroke="#b35600" stroke-width="2"/>
+<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
+<circle class="beacon" cy="-12" r="11" fill="none" stroke="#b35600" stroke-width="2.5"/>
+</g>
 <path d="M42 40l13 7" fill="none" stroke="#397df2" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#2657bc">1</tspan> TypeSpec</text></g>
-<g transform="translate(488 301)"><title>apache/fineract · 7</title>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#2657bc">1</tspan> PyRIT</text></g>
+<g transform="translate(504 293)"><title>microsoft/typespec · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
-<g transform="scale(1 0.8647)"><g class="tower" style="animation-delay:0.28s">
+<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.28s">
+<use xlink:href="#floor0" y="0"/>
+<use xlink:href="#roof0" y="-19"/>
+</g></g>
+<path d="M42 40l13 7" fill="none" stroke="#397df2" stroke-width="2"/>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#2657bc">1</tspan> TypeSpec</text></g>
+<g transform="translate(402 344)"><title>apache/fineract · 7</title>
+<path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
+<use xlink:href="#light" x="36" y="-18"/>
+<g transform="scale(1 0.8647)"><g class="tower" style="animation-delay:0.21s">
 <use xlink:href="#floor1" y="0"/>
 <use xlink:href="#floor1" y="-19"/>
 <use xlink:href="#floor1" y="-38"/>
@@ -167,10 +181,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#ed8736" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b64a18">7</tspan> fineract</text></g>
-<g transform="translate(402 344)"><title>apache/iceberg-python · 5</title>
+<g transform="translate(316 387)"><title>apache/iceberg-python · 5</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
-<use xlink:href="#light" x="36" y="-18"/>
-<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.21s">
+<use xlink:href="#tree" x="36" y="-18"/>
+<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
 <use xlink:href="#floor1" y="0"/>
 <use xlink:href="#floor1" y="-19"/>
 <use xlink:href="#floor1" y="-38"/>
@@ -183,10 +197,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#ed8736" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b64a18">5</tspan> PyIceberg</text></g>
-<g transform="translate(316 387)"><title>apache/airflow · 3</title>
+<g transform="translate(230 430)"><title>apache/airflow · 3</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
-<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
+<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
 <use xlink:href="#floor1" y="0"/>
 <use xlink:href="#floor1" y="-19"/>
 <use xlink:href="#floor1" y="-38"/>
@@ -197,7 +211,16 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#ed8736" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b64a18">3</tspan> airflow</text></g>
-<g transform="translate(230 430)"><title>apache/beam · 1</title>
+<g transform="translate(778 399)">
+<path d="M0 -42l84 42 -86 43.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
+<path d="M0 -42L84 0l-86 43.0 -84 -42Z" fill="#f8fbff"/>
+<path d="M0 -42L84 0l-86 43.0 -84 -42Z" fill="#ed8736" opacity=".14" stroke="#ffc589"/>
+<path d="M84 0l-86 43.0v19l86 -43.0Z" fill="#b64a18"/>
+<path d="M-2 43.0l-84 -42v19l84 42Z" fill="#ed8736"/>
+<path d="M75 0l-80 40.0" stroke="#ed8736" stroke-width="2.5" opacity=".62"/>
+<path class="traffic" d="M75 0l-80 40.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
+</g>
+<g transform="translate(778 399)"><title>apache/beam · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
@@ -206,7 +229,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#ed8736" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b64a18">1</tspan> beam</text></g>
-<g transform="translate(778 399)">
+<g transform="translate(778 611)">
 <path d="M0 -42l84 42 -480 240.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-480 240.0 -84 -42Z" fill="#f8fbff"/>
 <path d="M0 -42L84 0l-480 240.0 -84 -42Z" fill="#0dac90" opacity=".14" stroke="#65e5cf"/>
@@ -216,7 +239,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path class="traffic" d="M75 0l-474 237.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
 <text class="avenue" transform="translate(-156.0 134.0) skewY(-26.565)">AI &amp; ML</text>
 </g>
-<g transform="translate(282 647)">
+<g transform="translate(282 859)">
 <path d="M0 -42l84 42 -240 120.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-240 120.0 -84 -42Z" fill="#f8fbff"/>
 <path d="M0 -42L84 0l-240 120.0 -84 -42Z" fill="#9360e8" opacity=".14" stroke="#c19cff"/>
@@ -226,7 +249,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path class="traffic" d="M75 0l-234 117.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
 <text class="avenue" transform="translate(-36.0 74.0) skewY(-26.565)">DEV TOOLS</text>
 </g>
-<g transform="translate(778 399)"><title>NVIDIA/AutoFA · 3</title>
+<g transform="translate(778 611)"><title>NVIDIA/AutoFA · 3</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.63s">
@@ -240,7 +263,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">3</tspan> AutoFA</text></g>
-<g transform="translate(698 439)"><title>headroomlabs-ai/headroom · 2</title>
+<g transform="translate(698 651)"><title>headroomlabs-ai/headroom · 2</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.56s">
@@ -253,7 +276,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">2</tspan> headroom</text></g>
-<g transform="translate(618 479)"><title>ray-project/ray · 2</title>
+<g transform="translate(618 691)"><title>ray-project/ray · 2</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.49s">
@@ -266,7 +289,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">2</tspan> ray</text></g>
-<g transform="translate(538 519)"><title>cluely/unmodel · 1</title>
+<g transform="translate(538 731)"><title>cluely/unmodel · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.42s">
@@ -275,7 +298,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">1</tspan> unmodel</text></g>
-<g transform="translate(458 559)"><title>jax-ml/jax · 1</title>
+<g transform="translate(458 771)"><title>jax-ml/jax · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.35s">
@@ -284,7 +307,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">1</tspan> jax</text></g>
-<g transform="translate(378 599)"><title>vllm-project/vllm · 1</title>
+<g transform="translate(378 811)"><title>vllm-project/vllm · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.28s">
@@ -293,10 +316,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">1</tspan> vllm</text></g>
-<g transform="translate(282 647)"><title>morluto/rea · 31</title>
+<g transform="translate(282 859)"><title>morluto/rea · 31</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
-<g transform="scale(1 0.1952)"><g class="tower" style="animation-delay:0.21s">
+<g transform="scale(1 0.1307)"><g class="tower" style="animation-delay:0.21s">
 <use xlink:href="#floor3" y="0"/>
 <use xlink:href="#floor3" y="-19"/>
 <use xlink:href="#floor3" y="-38"/>
@@ -335,7 +358,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#9360e8" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#6b3aba">31</tspan> rea</text></g>
-<g transform="translate(202 687)"><title>astral-sh/ruff · 3</title>
+<g transform="translate(202 899)"><title>astral-sh/ruff · 3</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
@@ -349,7 +372,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#9360e8" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#6b3aba">3</tspan> ruff</text></g>
-<g transform="translate(122 727)"><title>npm/pacote · 1</title>
+<g transform="translate(122 939)"><title>npm/pacote · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
@@ -358,7 +381,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#9360e8" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#6b3aba">1</tspan> pacote</text></g>
-<g transform="translate(778 611)">
+<g transform="translate(778 823)">
 <path d="M0 -42l84 42 -430 215.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-430 215.0 -84 -42Z" fill="#f8fbff"/>
 <path d="M0 -42L84 0l-430 215.0 -84 -42Z" fill="#e65d80" opacity=".14" stroke="#ff9bb3"/>
@@ -368,7 +391,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path class="traffic" d="M75 0l-424 212.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
 <text class="avenue" transform="translate(-131.0 121.5) skewY(-26.565)">APPS &amp; SDKS</text>
 </g>
-<g transform="translate(332 834)">
+<g transform="translate(332 1046)">
 <path d="M0 -42l84 42 -86 43.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-86 43.0 -84 -42Z" fill="#f8fbff"/>
 <path d="M0 -42L84 0l-86 43.0 -84 -42Z" fill="#59829e" opacity=".14" stroke="#8abdda"/>
@@ -377,7 +400,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path d="M75 0l-80 40.0" stroke="#59829e" stroke-width="2.5" opacity=".62"/>
 <path class="traffic" d="M75 0l-80 40.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
 </g>
-<g transform="translate(778 611)"><title>elevenlabs/packages · 2</title>
+<g transform="translate(778 823)"><title>elevenlabs/packages · 2</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.42s">
@@ -390,7 +413,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#e65d80" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b32e5a">2</tspan> ElevenLabs</text></g>
-<g transform="translate(692 654)"><title>python-ring-doorbell/python-ring-doorbell · 2</title>
+<g transform="translate(692 866)"><title>python-ring-doorbell/python-ring-doorbell · 2</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.35s">
@@ -403,7 +426,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#e65d80" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b32e5a">2</tspan> Ring Doorbell</text></g>
-<g transform="translate(606 697)"><title>filecoin-project/lotus · 1</title>
+<g transform="translate(606 909)"><title>filecoin-project/lotus · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.28s">
@@ -412,7 +435,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#e65d80" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b32e5a">1</tspan> lotus</text></g>
-<g transform="translate(520 740)"><title>getsentry/sentry-javascript · 1</title>
+<g transform="translate(520 952)"><title>getsentry/sentry-javascript · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.21s">
@@ -421,7 +444,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#e65d80" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b32e5a">1</tspan> Sentry JS</text></g>
-<g transform="translate(434 783)"><title>google-labs-code/stitch-skills · 1</title>
+<g transform="translate(434 995)"><title>google-labs-code/stitch-skills · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
@@ -430,21 +453,20 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#e65d80" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#b32e5a">1</tspan> Stitch skills</text></g>
-<g transform="translate(332 834)"><title>ProjectMorrow/cordon · 1</title>
+<g transform="translate(332 1046)"><title>googleapis/google-cloud-python · 2</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
 <use xlink:href="#floor5" y="0"/>
-<use xlink:href="#roof5" y="-19"/>
+<use xlink:href="#floor5" y="-19"/>
+<use xlink:href="#roof5" y="-38"/>
+<g transform="translate(0 -45)">
+<path d="M-9 -4.5v-6L0 -6v6Z" fill="#59829e"/><path d="M0 0v-6l9 -4.5v6Z" fill="#355570"/>
+<path d="M0 -6L-9 -10.5 0 -15 9 -10.5Z" fill="#8abdda" stroke="#59829e" stroke-width=".7"/></g>
 </g></g>
-<g transform="translate(0 -35.00)">
-<path d="M0 0V-11" stroke="#b35600" stroke-width="2"/>
-<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
-<circle class="beacon" cy="-12" r="11" fill="none" stroke="#b35600" stroke-width="2.5"/>
-</g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> cordon</text></g>
-<g transform="translate(778 823)">
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">2</tspan> google-cloud-…</text></g>
+<g transform="translate(778 1035)">
 <path d="M0 -42l84 42 -258 129.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#f8fbff"/>
 <path d="M0 -42L84 0l-258 129.0 -84 -42Z" fill="#59829e" opacity=".14" stroke="#8abdda"/>
@@ -454,7 +476,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path class="traffic" d="M75 0l-252 126.0" stroke="#fffde7" stroke-width="2.5" stroke-dasharray="15 245"/>
 <text class="avenue" transform="translate(-45.0 78.5) skewY(-26.565)">COMMUNITY</text>
 </g>
-<g transform="translate(778 823)"><title>dagster-io/dagster · 1</title>
+<g transform="translate(778 1035)"><title>ProjectMorrow/cordon · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.21s">
@@ -462,8 +484,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> dagster</text></g>
-<g transform="translate(692 866)"><title>googleapis/google-cloud-python · 1</title>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> cordon</text></g>
+<g transform="translate(692 1078)"><title>dagster-io/dagster · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
@@ -471,8 +493,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> google-cloud-…</text></g>
-<g transform="translate(606 909)"><title>scipy/scipy · 1</title>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> dagster</text></g>
+<g transform="translate(606 1121)"><title>scipy/scipy · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
@@ -481,4 +503,4 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> scipy</text></g>
-<text x="981" y="1085" text-anchor="end" font-size="17" style="fill:#425372">1 building per repo · 1 floor per merged PR</text></svg>
+<text x="981" y="1297" text-anchor="end" font-size="17" style="fill:#425372">1 building per repo · 1 floor per merged PR</text></svg>

@@ -14,11 +14,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[82 merged pull requests across 25 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**ProjectMorrow/cordon #102**](https://github.com/ProjectMorrow/cordon/pull/102)
+**[84 merged pull requests across 26 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**microsoft/PyRIT #5199**](https://github.com/microsoft/PyRIT/pull/5199)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="82 merged pull requests across 25 repositories. One floor per merge. Latest merge in ProjectMorrow/cordon.">
+  <img src="profile/city-light.svg" width="100%" alt="84 merged pull requests across 26 repositories. One floor per merge. Latest merge in microsoft/PyRIT.">
 </picture>
 <!-- skyline:end -->
 
@@ -37,7 +37,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 <!-- merges:start -->
 <details>
-<summary><b>82 merged pull requests across 25 repositories</b></summary>
+<summary><b>84 merged pull requests across 26 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376) · [#77533](https://github.com/apache/airflow/pull/77533)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -50,10 +50,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - filecoin-project/lotus · [#14046](https://github.com/filecoin-project/lotus/pull/14046)
 - getsentry/sentry-javascript · [#26798](https://github.com/getsentry/sentry-javascript/pull/26798)
 - google-labs-code/stitch-skills · [#113](https://github.com/google-labs-code/stitch-skills/pull/113)
-- googleapis/google-cloud-python · [#19474](https://github.com/googleapis/google-cloud-python/pull/19474)
+- googleapis/google-cloud-python · [#19474](https://github.com/googleapis/google-cloud-python/pull/19474) · [#19477](https://github.com/googleapis/google-cloud-python/pull/19477)
 - headroomlabs-ai/headroom · [#4895](https://github.com/headroomlabs-ai/headroom/pull/4895) · [#4949](https://github.com/headroomlabs-ai/headroom/pull/4949)
 - jax-ml/jax · [#43357](https://github.com/jax-ml/jax/pull/43357)
 - microsoft/debugpy · [#2096](https://github.com/microsoft/debugpy/pull/2096) · [#2106](https://github.com/microsoft/debugpy/pull/2106)
+- microsoft/PyRIT · [#5199](https://github.com/microsoft/PyRIT/pull/5199)
 - microsoft/typespec · [#12780](https://github.com/microsoft/typespec/pull/12780)
 - microsoft/vscode-python-debugger · [#1145](https://github.com/microsoft/vscode-python-debugger/pull/1145) · [#1146](https://github.com/microsoft/vscode-python-debugger/pull/1146) · [#1147](https://github.com/microsoft/vscode-python-debugger/pull/1147) · [#1148](https://github.com/microsoft/vscode-python-debugger/pull/1148) · [#1149](https://github.com/microsoft/vscode-python-debugger/pull/1149) · [#1150](https://github.com/microsoft/vscode-python-debugger/pull/1150) · [#1172](https://github.com/microsoft/vscode-python-debugger/pull/1172)
 - morluto/rea · [#19322](https://github.com/morluto/rea/pull/19322) · [#19323](https://github.com/morluto/rea/pull/19323) · [#19398](https://github.com/morluto/rea/pull/19398) · [#19401](https://github.com/morluto/rea/pull/19401) · [#19411](https://github.com/morluto/rea/pull/19411) · [#19528](https://github.com/morluto/rea/pull/19528) · [#19530](https://github.com/morluto/rea/pull/19530) · [#19834](https://github.com/morluto/rea/pull/19834) · [#19842](https://github.com/morluto/rea/pull/19842) · [#19865](https://github.com/morluto/rea/pull/19865) · [#19866](https://github.com/morluto/rea/pull/19866) · [#19867](https://github.com/morluto/rea/pull/19867) · [#20363](https://github.com/morluto/rea/pull/20363) · [#20366](https://github.com/morluto/rea/pull/20366) · [#20368](https://github.com/morluto/rea/pull/20368) · [#20370](https://github.com/morluto/rea/pull/20370) · [#20371](https://github.com/morluto/rea/pull/20371) · [#21701](https://github.com/morluto/rea/pull/21701) · [#21702](https://github.com/morluto/rea/pull/21702) · [#21703](https://github.com/morluto/rea/pull/21703) · [#21705](https://github.com/morluto/rea/pull/21705) · [#21706](https://github.com/morluto/rea/pull/21706) · [#22080](https://github.com/morluto/rea/pull/22080) · [#22081](https://github.com/morluto/rea/pull/22081) · [#22082](https://github.com/morluto/rea/pull/22082) · [#22083](https://github.com/morluto/rea/pull/22083) · [#22085](https://github.com/morluto/rea/pull/22085) · [#23414](https://github.com/morluto/rea/pull/23414) · [#23415](https://github.com/morluto/rea/pull/23415) · [#23417](https://github.com/morluto/rea/pull/23417) · [#23419](https://github.com/morluto/rea/pull/23419)
