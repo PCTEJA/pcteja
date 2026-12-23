@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="1324" viewBox="0 0 1020 1324" role="img" aria-labelledby="t d">
-<title id="t">86 merged pull requests across 27 repositories</title>
-<desc id="d">BerriAI/litellm: 1, NVIDIA/AutoFA: 3, ProjectMorrow/cordon: 1, apache/airflow: 3, apache/beam: 1, apache/fineract: 7, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/PyRIT: 2, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 31, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
+<title id="t">89 merged pull requests across 27 repositories</title>
+<desc id="d">BerriAI/litellm: 1, NVIDIA/AutoFA: 3, ProjectMorrow/cordon: 1, apache/airflow: 3, apache/beam: 1, apache/fineract: 7, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, jax-ml/jax: 1, microsoft/PyRIT: 2, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 34, npm/pacote: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#121f3a}
 .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:15px}
@@ -72,7 +72,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <rect x="1" y="1" width="1018" height="1322" rx="22" fill="url(#bg)" stroke="#afc5e4" stroke-opacity=".6"/>
 <rect x="2" y="2" width="1016" height="1320" rx="22" fill="url(#dots)"/>
 <text x="40" y="49" class="kicker">OPEN SOURCE SKYLINE</text>
-<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">86 merged PRs</text>
+<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">89 merged PRs</text>
 <text x="40" y="138" font-size="23" style="fill:#425372">across 27 repositories</text>
 <rect x="40" y="168" width="13" height="13" rx="3" fill="#397df2"/>
 <text x="62" y="181" class="name">Microsoft <tspan font-weight="bold" style="fill:#2657bc">12</tspan></text>
@@ -81,14 +81,14 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <rect x="40" y="200" width="13" height="13" rx="3" fill="#0dac90"/>
 <text x="62" y="213" class="name">AI &amp; ML <tspan font-weight="bold" style="fill:#087669">10</tspan></text>
 <rect x="235" y="200" width="13" height="13" rx="3" fill="#9360e8"/>
-<text x="257" y="213" class="name">Dev tools <tspan font-weight="bold" style="fill:#6b3aba">35</tspan></text>
+<text x="257" y="213" class="name">Dev tools <tspan font-weight="bold" style="fill:#6b3aba">38</tspan></text>
 <rect x="40" y="232" width="13" height="13" rx="3" fill="#e65d80"/>
 <text x="62" y="245" class="name">Apps &amp; SDKs <tspan font-weight="bold" style="fill:#b32e5a">7</tspan></text>
 <rect x="235" y="232" width="13" height="13" rx="3" fill="#59829e"/>
 <text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#355570">6</tspan></text>
 <g transform="translate(47 277)">
 <circle r="6" fill="#b35600"/><circle class="beacon" r="10" fill="none" stroke="#b35600" stroke-width="1.5"/>
-<text x="16" y="6" font-size="17" font-weight="600" style="fill:#b35600">Latest merge · #53769</text></g>
+<text x="16" y="6" font-size="17" font-weight="600" style="fill:#b35600">Latest merge · #19843</text></g>
 <g transform="translate(762 164)">
 <path d="M0 -42l84 42 -344 172.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-344 172.0 -84 -42Z" fill="#f8fbff"/>
@@ -315,10 +315,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#0dac90" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#087669">1</tspan> vllm</text></g>
-<g transform="translate(282 859)"><title>morluto/rea · 31</title>
+<g transform="translate(282 859)"><title>morluto/rea · 34</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
-<g transform="scale(1 0.1307)"><g class="tower" style="animation-delay:0.21s">
+<g transform="scale(1 0.1192)"><g class="tower" style="animation-delay:0.21s">
 <use xlink:href="#floor3" y="0"/>
 <use xlink:href="#floor3" y="-19"/>
 <use xlink:href="#floor3" y="-38"/>
@@ -350,13 +350,21 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <use xlink:href="#floor3" y="-532"/>
 <use xlink:href="#floor3" y="-551"/>
 <use xlink:href="#floor3" y="-570"/>
-<use xlink:href="#roof3" y="-589"/>
-<g transform="translate(0 -596)">
+<use xlink:href="#floor3" y="-589"/>
+<use xlink:href="#floor3" y="-608"/>
+<use xlink:href="#floor3" y="-627"/>
+<use xlink:href="#roof3" y="-646"/>
+<g transform="translate(0 -653)">
 <path d="M-9 -4.5v-6L0 -6v6Z" fill="#9360e8"/><path d="M0 0v-6l9 -4.5v6Z" fill="#6b3aba"/>
 <path d="M0 -6L-9 -10.5 0 -15 9 -10.5Z" fill="#c19cff" stroke="#9360e8" stroke-width=".7"/></g>
 </g></g>
+<g transform="translate(0 -79.62)">
+<path d="M0 0V-11" stroke="#b35600" stroke-width="2"/>
+<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
+<circle class="beacon" cy="-12" r="11" fill="none" stroke="#b35600" stroke-width="2.5"/>
+</g>
 <path d="M42 40l13 7" fill="none" stroke="#9360e8" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#6b3aba">31</tspan> rea</text></g>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#6b3aba">34</tspan> rea</text></g>
 <g transform="translate(202 899)"><title>astral-sh/ruff · 3</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#light" x="36" y="-18"/>
@@ -482,11 +490,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <use xlink:href="#floor5" y="0"/>
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
-<g transform="translate(0 -35.00)">
-<path d="M0 0V-11" stroke="#b35600" stroke-width="2"/>
-<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
-<circle class="beacon" cy="-12" r="11" fill="none" stroke="#b35600" stroke-width="2.5"/>
-</g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#355570">1</tspan> litellm</text></g>
 <g transform="translate(692 1078)"><title>ProjectMorrow/cordon · 1</title>
