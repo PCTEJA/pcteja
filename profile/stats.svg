@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">The GitHub Telemetry, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 360, Total Commits  (last year) : 613, Total PRs: 272, Total Issues: 74, Contributed to (last year): 81</desc>
+        <desc id="descId">Total Stars Earned: 360, Total Commits  (last year) : 622, Total PRs: 278, Total Issues: 78, Contributed to (last year): 82</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.09081535507443;
+        stroke-dashoffset: 33.50408634894468;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >613</text>
+      >622</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >272</text>
+      >278</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >74</text>
+      >78</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >81</text>
+      >82</text>
     </g>
   </g>
     </svg>
