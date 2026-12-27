@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/merge-skyline.yml'
       - 'scripts/render_merges.py'
+      - 'scripts/skyline.py'
       - 'scripts/test_merges.py'
 
 permissions:
@@ -29,14 +30,17 @@ jobs:
           ref: main
       - name: Check renderer
         run: python3 -m unittest discover -s scripts -p 'test_merges.py'
-      - name: Read public merges and draw both themes
+      - name: Render the adaptive skyline from public merges
         env:
           GITHUB_TOKEN: ${{ github.token }}
           PROFILE_USER: ${{ github.repository_owner }}
         run: python3 scripts/render_merges.py
       - name: Publish only changed profile files
         run: |
-          git add -- README.md profile/city-light.svg profile/city-dark.svg
+          git add -- README.md
+          if [ -f profile/open-source-skyline.svg ]; then
+            git add -- profile/open-source-skyline.svg
+          fi
           if git diff --cached --quiet; then
             echo "Profile is already current."
             exit 0
