@@ -306,17 +306,17 @@
 <circle cx="6" cy="-28" r="3.5" fill="#ffca48" opacity="1" />
 </g></g>
 </g>
-<rect x="2" y="1" width="54" height="54" rx="15" fill="#d7e2f1" opacity="1" class="v14" />
-<g transform="translate(29 28) rotate(0) scale(1)" opacity="1">
-<rect x="-25" y="-25" width="50" height="50" rx="13" fill="#ffffff" opacity="1" />
-<g class="brand" transform="scale(1.391304347826087) translate(-11.5 -11.5)"><title>Microsoft</title>
+<rect x="0" y="-8" width="72" height="72" rx="18" fill="#d7e2f1" opacity="1" class="v14" />
+<g transform="translate(36 28) rotate(0) scale(1)" opacity="1">
+<rect x="-34" y="-34" width="68" height="68" rx="16" fill="#ffffff" opacity="1" />
+<g class="brand" transform="scale(2.130434782608696) translate(-11.5 -11.5)"><title>Microsoft</title>
 <path d="M1 1h10v10H1z" fill="#f35325" stroke="none" stroke-width="1" opacity="1" />
 <path d="M12 1h10v10H12z" fill="#81bc06" stroke="none" stroke-width="1" opacity="1" />
 <path d="M1 12h10v10H1z" fill="#05a6f0" stroke="none" stroke-width="1" opacity="1" />
 <path d="M12 12h10v10H12z" fill="#ffba08" stroke="none" stroke-width="1" opacity="1" />
 </g></g>
-<text x="70" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">Microsoft</text>
-<text x="71" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#2358be" letter-spacing="0" class="v15">12 PRs</text>
+<text x="86" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">Microsoft</text>
+<text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#2358be" letter-spacing="0" class="v15">12 PRs</text>
 <text x="5" y="94" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">VS Code Python</text>
 <text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#2358be" letter-spacing="0" class="v15">7</text>
 <text x="5" y="124" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">PyRIT</text>
@@ -633,10 +633,10 @@
 <circle cx="6" cy="-28" r="3.5" fill="#ffca48" opacity="1" />
 </g></g>
 </g>
-<rect x="2" y="1" width="54" height="54" rx="15" fill="#d7e2f1" opacity="1" class="v14" />
-<g transform="translate(29 28) rotate(0) scale(1)" opacity="1">
-<rect x="-25" y="-25" width="50" height="50" rx="13" fill="#ffffff" opacity="1" />
-<g class="brand" transform="scale(0.03330625507717303) translate(-400.0 -615.5)"><title>Apache</title>
+<rect x="0" y="-8" width="72" height="72" rx="18" fill="#d7e2f1" opacity="1" class="v14" />
+<g transform="translate(36 28) rotate(0) scale(1)" opacity="1">
+<rect x="-34" y="-34" width="68" height="68" rx="16" fill="#ffffff" opacity="1" />
+<g class="brand" transform="scale(0.04955320877335499) translate(-400.0 -615.5)"><title>Apache</title>
 <path d="M340.565 490.125C371.984 412.419 407.04 334.865 444.655 266.127C388.506 224.415 334.59 134.468 312.439 94.616C304.483 103.656 299.318 114.069 296.976 122.539C276.107 197.903 350.394 288.909 290.56 255.659C240.706 227.952 128.448 167.276 85.6282 227.583C133.585 289.214 259.016 444.273 340.565 490.125Z" fill="#DD552C" stroke="none" stroke-width="1" opacity="1" />
 <path d="M444.655 266.127C481.103 199.523 519.944 141.19 560.214 99.1643C560.214 99.1643 520.049 157.313 462.68 273.555C497.424 283.125 596.373 302.762 734.199 267.154C737.588 242.103 720.749 214.548 636.838 205.323C582.057 199.307 702.592 74.4897 615.272 15.4582C612.453 13.549 609.682 11.8645 606.967 10.3564C604.04 9.30555 600.948 8.34295 597.648 7.48463C495.667 -19.1313 481.532 153.824 440.837 116.644C375.076 56.5612 333.568 70.5992 312.439 94.616C334.59 134.468 388.506 224.415 444.655 266.127Z" fill="#F79A23" stroke="none" stroke-width="1" opacity="1" />
 <path d="M258.543 714.009C281.565 645.031 309.259 567.534 340.565 490.125C259.016 444.273 133.585 289.214 85.6282 227.583C77.0666 239.632 71.2159 256.437 69.267 279.419C58.8087 402.865 186.137 494.256 160.753 510.949C127.177 533.032 60.3486 457.902 34.0103 505.638C72.1864 554.691 149.95 643.322 258.543 714.009Z" fill="#D22128" stroke="none" stroke-width="1" opacity="1" />
@@ -645,8 +645,8 @@
 <path d="M283.454 726.427C266.431 780.212 249.637 837.672 233.336 898.396C227.553 919.926 221.839 941.857 216.205 964.27C342.735 1006.05 459.248 964.366 463.198 912.706C463.23 912.297 463.154 911.992 463.178 911.599C466.189 856.883 384.195 887.213 386.136 854.317C388.085 821.179 529.284 854.124 572.95 783.076C576.298 777.629 578.48 772.792 580.172 768.196C446.861 773.506 321.337 738.235 283.454 726.427Z" fill="#7C297D" stroke="none" stroke-width="1" opacity="1" />
 <path d="M34.0104 505.638C32.1657 508.983 30.5015 512.85 29.082 517.47C4.56029 597.182 177.956 704.263 154.365 727.606C133.1 748.639 105.386 700.573 71.2119 720.427C67.4665 722.609 63.6649 725.36 59.7631 729.363C21.1139 768.966 59.1576 883.058 168.813 943.959C143.225 1029.89 117.749 1125.91 92.8102 1226.31C101.857 1223.14 112.684 1219.97 115.379 1211.43C119.425 1194.8 144.432 1093.56 185.034 956.224C185.034 956.224 192.445 928.092 206.011 881.743C218.554 838.883 236.379 780.429 258.543 714.009C149.95 643.322 72.1864 554.691 34.0104 505.638Z" fill="#7C297D" stroke="none" stroke-width="1" opacity="1" />
 </g></g>
-<text x="70" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">Apache</text>
-<text x="71" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#b94a16" letter-spacing="0" class="v16">17 PRs</text>
+<text x="86" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">Apache</text>
+<text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#b94a16" letter-spacing="0" class="v16">17 PRs</text>
 <text x="5" y="94" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">Fineract</text>
 <text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#b94a16" letter-spacing="0" class="v16">8</text>
 <text x="5" y="124" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">PyIceberg</text>
@@ -806,18 +806,18 @@
 <circle cx="6" cy="-28" r="3.5" fill="#ffca48" opacity="1" />
 </g></g>
 </g>
-<rect x="2" y="1" width="54" height="54" rx="15" fill="#d7e2f1" opacity="1" class="v14" />
-<g transform="translate(29 28) rotate(0) scale(1)" opacity="1">
-<rect x="-25" y="-25" width="50" height="50" rx="13" fill="#ffffff" opacity="1" />
-<g class="brand" transform="scale(0.265625) translate(-64.0 -64.0)"><title>Google</title>
+<rect x="0" y="-8" width="72" height="72" rx="18" fill="#d7e2f1" opacity="1" class="v14" />
+<g transform="translate(36 28) rotate(0) scale(1)" opacity="1">
+<rect x="-34" y="-34" width="68" height="68" rx="16" fill="#ffffff" opacity="1" />
+<g class="brand" transform="scale(0.3984375) translate(-64.0 -64.0)"><title>Google</title>
 <path d="M44.59 4.21a63.28 63.28 0 004.33 120.9 67.6 67.6 0 0032.36.35 57.13 57.13 0 0025.9-13.46 57.44 57.44 0 0016-26.26 74.33 74.33 0 001.61-33.58H65.27v24.69h34.47a29.72 29.72 0 01-12.66 19.52 36.16 36.16 0 01-13.93 5.5 41.29 41.29 0 01-15.1 0A37.16 37.16 0 0144 95.74a39.3 39.3 0 01-14.5-19.42 38.31 38.31 0 010-24.63 39.25 39.25 0 019.18-14.91A37.17 37.17 0 0176.13 27a34.28 34.28 0 0113.64 8q5.83-5.8 11.64-11.63c2-2.09 4.18-4.08 6.15-6.22A61.22 61.22 0 0087.2 4.59a64 64 0 00-42.61-.38z" fill="#fff" stroke="none" stroke-width="1" opacity="1" />
 <path d="M44.59 4.21a64 64 0 0142.61.37 61.22 61.22 0 0120.35 12.62c-2 2.14-4.11 4.14-6.15 6.22Q95.58 29.23 89.77 35a34.28 34.28 0 00-13.64-8 37.17 37.17 0 00-37.46 9.74 39.25 39.25 0 00-9.18 14.91L8.76 35.6A63.53 63.53 0 0144.59 4.21z" fill="#e33629" stroke="none" stroke-width="1" opacity="1" />
 <path d="M3.26 51.5a62.93 62.93 0 015.5-15.9l20.73 16.09a38.31 38.31 0 000 24.63q-10.36 8-20.73 16.08a63.33 63.33 0 01-5.5-40.9z" fill="#f8bd00" stroke="none" stroke-width="1" opacity="1" />
 <path d="M65.27 52.15h59.52a74.33 74.33 0 01-1.61 33.58 57.44 57.44 0 01-16 26.26c-6.69-5.22-13.41-10.4-20.1-15.62a29.72 29.72 0 0012.66-19.54H65.27c-.01-8.22 0-16.45 0-24.68z" fill="#587dbd" stroke="none" stroke-width="1" opacity="1" />
 <path d="M8.75 92.4q10.37-8 20.73-16.08A39.3 39.3 0 0044 95.74a37.16 37.16 0 0014.08 6.08 41.29 41.29 0 0015.1 0 36.16 36.16 0 0013.93-5.5c6.69 5.22 13.41 10.4 20.1 15.62a57.13 57.13 0 01-25.9 13.47 67.6 67.6 0 01-32.36-.35 63 63 0 01-23-11.59A63.73 63.73 0 018.75 92.4z" fill="#319f43" stroke="none" stroke-width="1" opacity="1" />
 </g></g>
-<text x="70" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">Google</text>
-<text x="71" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#ad6207" letter-spacing="0" class="v17">3 PRs</text>
+<text x="86" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">Google</text>
+<text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#ad6207" letter-spacing="0" class="v17">3 PRs</text>
 <text x="5" y="94" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">Cloud Python</text>
 <text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#ad6207" letter-spacing="0" class="v17">2</text>
 <text x="5" y="124" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">Stitch Skills</text>
@@ -964,14 +964,14 @@
 <circle cx="6" cy="-28" r="3.5" fill="#ffca48" opacity="1" />
 </g></g>
 </g>
-<rect x="2" y="1" width="54" height="54" rx="15" fill="#d7e2f1" opacity="1" class="v14" />
-<g transform="translate(29 28) rotate(0) scale(1)" opacity="1">
-<rect x="-25" y="-25" width="50" height="50" rx="13" fill="#ffffff" opacity="1" />
-<g class="brand" transform="scale(1.625) translate(-12.0 -12.0)"><title>NVIDIA</title>
+<rect x="0" y="-8" width="72" height="72" rx="18" fill="#d7e2f1" opacity="1" class="v14" />
+<g transform="translate(36 28) rotate(0) scale(1)" opacity="1">
+<rect x="-34" y="-34" width="68" height="68" rx="16" fill="#ffffff" opacity="1" />
+<g class="brand" transform="scale(2.4583333333333335) translate(-12.0 -12.0)"><title>NVIDIA</title>
 <path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z" fill="#76b900" stroke="none" stroke-width="1" opacity="1" />
 </g></g>
-<text x="70" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">NVIDIA</text>
-<text x="71" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#416f12" letter-spacing="0" class="v18">3 PRs</text>
+<text x="86" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6" class="v3">NVIDIA</text>
+<text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#416f12" letter-spacing="0" class="v18">3 PRs</text>
 <text x="5" y="94" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0" class="v3">AutoFA</text>
 <text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#416f12" letter-spacing="0" class="v18">3</text>
 </g>
