@@ -131,15 +131,27 @@ def profile_text(text, user, merges):
             f"[#{n}](https://github.com/{repo}/pull/{n})" for n in sorted(grouped[repo])
         ]
         index.append("- " + repo + " · " + " · ".join(links))
+    if PYTORCH_PR in merges:
+        index.extend(["", "PyTorch #207131 was closed after its changes [landed on main](https://github.com/pytorch/pytorch/commit/3102ecfed49b1b9f91ff8b67704b5cbb00045d22)."])
     index.extend(["", "</details>"])
     text = replace_section(text, "skyline", summary)
     return replace_section(text, "merges", "\n".join(index))
+
+
+PYTORCH_PR = ("pytorch/pytorch", 207131)
+
+
+def include_landings(user, merges):
+    # PyTorch's merge bot closed this PR with a separate commit on main.
+    if user.casefold() == "pcteja":
+        merges.setdefault(PYTORCH_PR, "2026-12-15T11:23:44Z")
 
 
 def render(user):
     merges = public_merges(user)
     if not merges:
         raise ValueError("No eligible merges. Preserving previous profile.")
+    include_landings(user, merges)
     latest, number = max(merges, key=lambda key: (merges[key], key))
     counts = Counter(repo for repo, _ in merges)
     readme = Path("README.md")

@@ -24,6 +24,16 @@ def response(numbers):
 
 
 class TestRefresh(unittest.TestCase):
+    def test_pytorch_landing(self):
+        merges = {}
+        bot.include_landings("other", merges)
+        self.assertFalse(merges)
+        bot.include_landings("PCTEJA", merges)
+        self.assertEqual(list(merges), [bot.PYTORCH_PR])
+        merges[bot.PYTORCH_PR] = "native"
+        bot.include_landings("pcteja", merges)
+        self.assertEqual(merges, {bot.PYTORCH_PR: "native"})
+
     def test_pages_and_incomplete_results(self):
         with patch.object(
             bot,
