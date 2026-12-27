@@ -7,11 +7,11 @@ import json
 import os
 from pathlib import Path
 import re
-from urllib.parse import quote_plus, urlencode
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-SEARCH = 'https://github.com/search?type=pullrequests&q='
+EXCLUDED_REPOS = {'cordon', 'spiderman_extension', 'spiderman-water-reminder-extension'}
 
 
 def search(query, page):
@@ -72,7 +72,9 @@ def public_merges(user):
     result = collect(date(2008, 1, 1), datetime.now(timezone.utc).date())
     if not result:
         raise ValueError('Empty search response. Preserving previous profile.')
-    return result
+    # Filter only after verifying pagination against GitHub's unfiltered total.
+    return {key: when for key, when in result.items()
+            if key[0].split('/')[-1].casefold() not in EXCLUDED_REPOS}
 
 
 # The first two districts follow GitHub organizations. The others group projects by use.
@@ -262,7 +264,7 @@ def profile_text(text, user, merges):
     grouped = defaultdict(list)
     for repo, number in merges:
         grouped[repo].append(number)
-    link = SEARCH + quote_plus(query_for(user))
+    link = '#profile-merges'
     latest, num = max(merges, key=lambda key: (merges[key], key))
     stats = f'{len(merges)} merged pull requests across {len(grouped)} repositories'
     summary = f"""**[{stats}]({link})** · Latest merge [**{latest} #{num}**](https://github.com/{latest}/pull/{num})
@@ -271,11 +273,11 @@ def profile_text(text, user, merges):
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
   <img src="profile/city-light.svg" width="100%" alt="{stats}. One floor per merge. Latest merge in {latest}.">
 </picture>"""
-    index = ['<details>', f'<summary><b>{stats}</b></summary>', '']
+    index = ['<a name="profile-merges"></a>', '', '<details>', f'<summary><b>{stats}</b></summary>', '']
     for repo in sorted(grouped, key=str.lower):
         links = [f'[#{n}](https://github.com/{repo}/pull/{n})' for n in sorted(grouped[repo])]
         index.append('- ' + repo + ' · ' + ' · '.join(links))
-    index.extend(['', f'[See all merged pull requests on GitHub →]({link})', '', '</details>'])
+    index.extend(['', '</details>'])
     text = replace_section(text, 'skyline', summary)
     return replace_section(text, 'merges', '\n'.join(index))
 
