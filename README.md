@@ -14,11 +14,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[96 merged pull requests across 30 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**developerwebapp3127-arch/spiderman-water-reminder-extension #1**](https://github.com/developerwebapp3127-arch/spiderman-water-reminder-extension/pull/1)
+**[94 merged pull requests across 28 repositories](#profile-merges)** · Latest merge [**morluto/rea #23916**](https://github.com/morluto/rea/pull/23916)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="96 merged pull requests across 30 repositories. One floor per merge. Latest merge in developerwebapp3127-arch/spiderman-water-reminder-extension.">
+  <img src="profile/city-light.svg" width="100%" alt="94 merged pull requests across 28 repositories. One floor per merge. Latest merge in morluto/rea.">
 </picture>
 <!-- skyline:end -->
 
@@ -36,8 +36,10 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - **[Apache Fineract](https://github.com/apache/fineract)** [![Apache Fineract stars](https://img.shields.io/github/stars/apache/fineract?style=flat&label=stars&color=ffce00&labelColor=484848)](https://github.com/apache/fineract/stargazers) — Switched account number format lookups to QueryDSL. [#7194](https://github.com/apache/fineract/pull/7194)
 
 <!-- merges:start -->
+<a name="profile-merges"></a>
+
 <details>
-<summary><b>96 merged pull requests across 30 repositories</b></summary>
+<summary><b>94 merged pull requests across 28 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376) · [#77533](https://github.com/apache/airflow/pull/77533)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -47,7 +49,6 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - BerriAI/litellm · [#53769](https://github.com/BerriAI/litellm/pull/53769)
 - cluely/unmodel · [#13](https://github.com/cluely/unmodel/pull/13)
 - dagster-io/dagster · [#34557](https://github.com/dagster-io/dagster/pull/34557)
-- developerwebapp3127-arch/spiderman-water-reminder-extension · [#1](https://github.com/developerwebapp3127-arch/spiderman-water-reminder-extension/pull/1)
 - elevenlabs/packages · [#1207](https://github.com/elevenlabs/packages/pull/1207) · [#1244](https://github.com/elevenlabs/packages/pull/1244)
 - filecoin-project/lotus · [#14046](https://github.com/filecoin-project/lotus/pull/14046)
 - getsentry/sentry-javascript · [#26798](https://github.com/getsentry/sentry-javascript/pull/26798)
@@ -64,13 +65,10 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - npm/pacote · [#536](https://github.com/npm/pacote/pull/536)
 - NVIDIA/AutoFA · [#38](https://github.com/NVIDIA/AutoFA/pull/38) · [#39](https://github.com/NVIDIA/AutoFA/pull/39) · [#55](https://github.com/NVIDIA/AutoFA/pull/55)
 - openclaw/openclaw · [#221793](https://github.com/openclaw/openclaw/pull/221793)
-- ProjectMorrow/cordon · [#102](https://github.com/ProjectMorrow/cordon/pull/102)
 - python-ring-doorbell/python-ring-doorbell · [#566](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/566) · [#567](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/567)
 - ray-project/ray · [#68155](https://github.com/ray-project/ray/pull/68155) · [#68790](https://github.com/ray-project/ray/pull/68790)
 - scipy/scipy · [#27215](https://github.com/scipy/scipy/pull/27215)
 - vllm-project/vllm · [#70435](https://github.com/vllm-project/vllm/pull/70435)
-
-[See all merged pull requests on GitHub →](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)
 
 </details>
 <!-- merges:end -->

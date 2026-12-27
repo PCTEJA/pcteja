@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="1412" viewBox="0 0 1020 1412" role="img" aria-labelledby="t d">
-<title id="t">96 merged pull requests across 30 repositories</title>
-<desc id="d">BerriAI/litellm: 1, NVIDIA/AutoFA: 3, ProjectMorrow/cordon: 1, apache/airflow: 3, apache/beam: 1, apache/fineract: 8, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, developerwebapp3127-arch/spiderman-water-reminder-extension: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, hummingbot/hummingbot: 1, jax-ml/jax: 1, microsoft/PyRIT: 2, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 37, npm/pacote: 1, openclaw/openclaw: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1020" height="1324" viewBox="0 0 1020 1324" role="img" aria-labelledby="t d">
+<title id="t">94 merged pull requests across 28 repositories</title>
+<desc id="d">BerriAI/litellm: 1, NVIDIA/AutoFA: 3, apache/airflow: 3, apache/beam: 1, apache/fineract: 8, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, hummingbot/hummingbot: 1, jax-ml/jax: 1, microsoft/PyRIT: 2, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 37, npm/pacote: 1, openclaw/openclaw: 1, python-ring-doorbell/python-ring-doorbell: 2, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f2f6ff}
 .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:15px}
@@ -69,11 +69,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <g transform="skewY(-26.565)" fill="#fff4bc"><rect x="4" y="-14" width="6" height="9" opacity=".45"/><rect x="13" y="-14" width="6" height="9" opacity=".78"/></g></g>
 <g id="roof5"><path d="M-22 -11L0 -22 22 -11 0 0Z" stroke="#8abdda" fill="#8abdda"/><path d="M-17 -11L0 -19.5 17 -11 0 -2.5Z" stroke="#59829e" fill="none" opacity=".58"/></g>
 </defs>
-<rect x="1" y="1" width="1018" height="1410" rx="22" fill="url(#bg)" stroke="#536990" stroke-opacity=".6"/>
-<rect x="2" y="2" width="1016" height="1408" rx="22" fill="url(#dots)"/>
+<rect x="1" y="1" width="1018" height="1322" rx="22" fill="url(#bg)" stroke="#536990" stroke-opacity=".6"/>
+<rect x="2" y="2" width="1016" height="1320" rx="22" fill="url(#dots)"/>
 <text x="40" y="49" class="kicker">OPEN SOURCE SKYLINE</text>
-<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">96 merged PRs</text>
-<text x="40" y="138" font-size="23" style="fill:#adc0df">across 30 repositories</text>
+<text x="38" y="102" font-size="41" font-weight="750" letter-spacing="-1.5">94 merged PRs</text>
+<text x="40" y="138" font-size="23" style="fill:#adc0df">across 28 repositories</text>
 <rect x="40" y="168" width="13" height="13" rx="3" fill="#397df2"/>
 <text x="62" y="181" class="name">Microsoft <tspan font-weight="bold" style="fill:#86baff">12</tspan></text>
 <rect x="235" y="168" width="13" height="13" rx="3" fill="#ed8736"/>
@@ -85,10 +85,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <rect x="40" y="232" width="13" height="13" rx="3" fill="#e65d80"/>
 <text x="62" y="245" class="name">Apps &amp; SDKs <tspan font-weight="bold" style="fill:#ff9bb3">7</tspan></text>
 <rect x="235" y="232" width="13" height="13" rx="3" fill="#59829e"/>
-<text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#8abdda">9</tspan></text>
+<text x="257" y="245" class="name">Community <tspan font-weight="bold" style="fill:#8abdda">7</tspan></text>
 <g transform="translate(47 277)">
 <circle r="6" fill="#ffcf55"/><circle class="beacon" r="10" fill="none" stroke="#ffcf55" stroke-width="1.5"/>
-<text x="16" y="6" font-size="17" font-weight="600" style="fill:#ffcf55">Latest merge · #1</text></g>
+<text x="16" y="6" font-size="17" font-weight="600" style="fill:#ffcf55">Latest merge · #23916</text></g>
 <g transform="translate(762 164)">
 <path d="M0 -42l84 42 -344 172.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
 <path d="M0 -42L84 0l-344 172.0 -84 -42Z" fill="#253755"/>
@@ -362,6 +362,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path d="M-9 -4.5v-6L0 -6v6Z" fill="#9360e8"/><path d="M0 0v-6l9 -4.5v6Z" fill="#6b3aba"/>
 <path d="M0 -6L-9 -10.5 0 -15 9 -10.5Z" fill="#c19cff" stroke="#9360e8" stroke-width=".7"/></g>
 </g></g>
+<g transform="translate(0 -79.41)">
+<path d="M0 0V-11" stroke="#ffcf55" stroke-width="2"/>
+<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
+<circle class="beacon" cy="-12" r="11" fill="none" stroke="#ffcf55" stroke-width="2.5"/>
+</g>
 <path d="M42 40l13 7" fill="none" stroke="#9360e8" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#c19cff">37</tspan> rea</text></g>
 <g transform="translate(202 899)"><title>astral-sh/ruff · 3</title>
@@ -473,34 +478,16 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">2</tspan> google-cloud-…</text></g>
 <g transform="translate(778 1035)">
-<path d="M0 -42l84 42 -602 301.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
-<path d="M0 -42L84 0l-602 301.0 -84 -42Z" fill="#253755"/>
-<path d="M0 -42L84 0l-602 301.0 -84 -42Z" fill="#59829e" opacity=".14" stroke="#8abdda"/>
-<path d="M84 0l-602 301.0v19l602 -301.0Z" fill="#355570"/>
-<path d="M-518 301.0l-84 -42v19l84 42Z" fill="#59829e"/>
-<path d="M75 0l-596 298.0" stroke="#59829e" stroke-width="2.5" opacity=".62"/>
-<path class="traffic" d="M75 0l-596 298.0" stroke="#fff4bc" stroke-width="2.5" stroke-dasharray="15 245"/>
-<text class="avenue" transform="translate(-217.0 164.5) skewY(-26.565)">COMMUNITY</text>
+<path d="M0 -42l84 42 -430 215.0 -84 -42Z" transform="translate(0 25)" fill="#0a1435" opacity=".12"/>
+<path d="M0 -42L84 0l-430 215.0 -84 -42Z" fill="#253755"/>
+<path d="M0 -42L84 0l-430 215.0 -84 -42Z" fill="#59829e" opacity=".14" stroke="#8abdda"/>
+<path d="M84 0l-430 215.0v19l430 -215.0Z" fill="#355570"/>
+<path d="M-346 215.0l-84 -42v19l84 42Z" fill="#59829e"/>
+<path d="M75 0l-424 212.0" stroke="#59829e" stroke-width="2.5" opacity=".62"/>
+<path class="traffic" d="M75 0l-424 212.0" stroke="#fff4bc" stroke-width="2.5" stroke-dasharray="15 245"/>
+<text class="avenue" transform="translate(-131.0 121.5) skewY(-26.565)">COMMUNITY</text>
 </g>
 <g transform="translate(778 1035)"><title>BerriAI/litellm · 1</title>
-<path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
-<use xlink:href="#tree" x="36" y="-18"/>
-<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.49s">
-<use xlink:href="#floor5" y="0"/>
-<use xlink:href="#roof5" y="-19"/>
-</g></g>
-<path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> litellm</text></g>
-<g transform="translate(692 1078)"><title>ProjectMorrow/cordon · 1</title>
-<path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
-<use xlink:href="#light" x="36" y="-18"/>
-<g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.42s">
-<use xlink:href="#floor5" y="0"/>
-<use xlink:href="#roof5" y="-19"/>
-</g></g>
-<path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> cordon</text></g>
-<g transform="translate(606 1121)"><title>dagster-io/dagster · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.35s">
@@ -508,31 +495,26 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> dagster</text></g>
-<g transform="translate(520 1164)"><title>developerwebapp3127-arch/spiderman-water-reminder-extension · 1</title>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> litellm</text></g>
+<g transform="translate(692 1078)"><title>dagster-io/dagster · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
-<use xlink:href="#tree" x="36" y="-18"/>
+<use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.28s">
 <use xlink:href="#floor5" y="0"/>
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
-<g transform="translate(0 -35.00)">
-<path d="M0 0V-11" stroke="#ffcf55" stroke-width="2"/>
-<circle cy="-12" r="6.5" fill="#ffd34a" stroke="#a95100" stroke-width="2"/>
-<circle class="beacon" cy="-12" r="11" fill="none" stroke="#ffcf55" stroke-width="2.5"/>
-</g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
-<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> spiderman-wat…</text></g>
-<g transform="translate(434 1207)"><title>hummingbot/hummingbot · 1</title>
+<text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> dagster</text></g>
+<g transform="translate(606 1121)"><title>hummingbot/hummingbot · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
-<use xlink:href="#light" x="36" y="-18"/>
+<use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.21s">
 <use xlink:href="#floor5" y="0"/>
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> hummingbot</text></g>
-<g transform="translate(348 1250)"><title>openclaw/openclaw · 1</title>
+<g transform="translate(520 1164)"><title>openclaw/openclaw · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
 <use xlink:href="#tree" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.14s">
@@ -541,13 +523,13 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fi
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> openclaw</text></g>
-<g transform="translate(262 1293)"><title>scipy/scipy · 1</title>
+<g transform="translate(434 1207)"><title>scipy/scipy · 1</title>
 <path d="M-22 -11L0 -22 37 -4 15 7Z" fill="#16294b" opacity=".18"/>
-<use xlink:href="#tree" x="36" y="-18"/>
+<use xlink:href="#light" x="36" y="-18"/>
 <g transform="scale(1 1.0000)"><g class="tower" style="animation-delay:0.07s">
 <use xlink:href="#floor5" y="0"/>
 <use xlink:href="#roof5" y="-19"/>
 </g></g>
 <path d="M42 40l13 7" fill="none" stroke="#59829e" stroke-width="2"/>
 <text class="mono" x="58" y="55"><tspan font-weight="bold" style="fill:#8abdda">1</tspan> scipy</text></g>
-<text x="981" y="1385" text-anchor="end" font-size="17" style="fill:#adc0df">1 building per repo · 1 floor per merged PR</text></svg>
+<text x="981" y="1297" text-anchor="end" font-size="17" style="fill:#adc0df">1 building per repo · 1 floor per merged PR</text></svg>
