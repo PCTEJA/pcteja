@@ -14,11 +14,11 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[95 merged pull requests across 29 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**morluto/rea #23916**](https://github.com/morluto/rea/pull/23916)
+**[96 merged pull requests across 30 repositories](https://github.com/search?type=pullrequests&q=author%3APCTEJA+is%3Apr+is%3Amerged+is%3Apublic+-user%3APCTEJA)** · Latest merge [**developerwebapp3127-arch/spiderman-water-reminder-extension #1**](https://github.com/developerwebapp3127-arch/spiderman-water-reminder-extension/pull/1)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/city-dark.svg">
-  <img src="profile/city-light.svg" width="100%" alt="95 merged pull requests across 29 repositories. One floor per merge. Latest merge in morluto/rea.">
+  <img src="profile/city-light.svg" width="100%" alt="96 merged pull requests across 30 repositories. One floor per merge. Latest merge in developerwebapp3127-arch/spiderman-water-reminder-extension.">
 </picture>
 <!-- skyline:end -->
 
@@ -37,7 +37,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 
 <!-- merges:start -->
 <details>
-<summary><b>95 merged pull requests across 29 repositories</b></summary>
+<summary><b>96 merged pull requests across 30 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376) · [#77533](https://github.com/apache/airflow/pull/77533)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -47,6 +47,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - BerriAI/litellm · [#53769](https://github.com/BerriAI/litellm/pull/53769)
 - cluely/unmodel · [#13](https://github.com/cluely/unmodel/pull/13)
 - dagster-io/dagster · [#34557](https://github.com/dagster-io/dagster/pull/34557)
+- developerwebapp3127-arch/spiderman-water-reminder-extension · [#1](https://github.com/developerwebapp3127-arch/spiderman-water-reminder-extension/pull/1)
 - elevenlabs/packages · [#1207](https://github.com/elevenlabs/packages/pull/1207) · [#1244](https://github.com/elevenlabs/packages/pull/1244)
 - filecoin-project/lotus · [#14046](https://github.com/filecoin-project/lotus/pull/14046)
 - getsentry/sentry-javascript · [#26798](https://github.com/getsentry/sentry-javascript/pull/26798)
