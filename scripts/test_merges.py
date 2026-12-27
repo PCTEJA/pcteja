@@ -73,7 +73,7 @@ class TestRefresh(unittest.TestCase):
             self.assertEqual(updated, bot.profile_text(updated, "PCTEJA", merges))
             text = updated
             counts = bot.Counter(repo for repo, _ in merges)
-            self.assertIn('src="profile/open-source-skyline.svg"', updated)
+            self.assertIn(f'src="profile/open-source-skyline.svg?v={n}"', updated)
             svg = bot.skyline(counts, name, n)
             ElementTree.fromstring(svg)
             self.assertEqual(svg.count('class="floor"'), n)

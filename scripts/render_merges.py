@@ -10,7 +10,8 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-from skyline import skyline
+from skyline import skyline, draw
+from hashlib import sha256
 
 EXCLUDED_REPOS = {"cordon", "spiderman_extension", "spiderman-water-reminder-extension"}
 
@@ -109,7 +110,8 @@ def replace_section(text, key, body):
     )
 
 
-def profile_text(text, user, merges):
+def profile_text(text, user, merges, version=None):
+    version = version or str(len(merges))
     grouped = defaultdict(list)
     for repo, number in merges:
         grouped[repo].append(number)
@@ -118,7 +120,7 @@ def profile_text(text, user, merges):
     stats = f"{len(merges)} merged pull requests across {len(grouped)} repositories"
     summary = f"""**[{stats}]({link})** · Latest merge [**{latest} #{num}**](https://github.com/{latest}/pull/{num})
 
-<img src="profile/open-source-skyline.svg" width="100%" alt="{stats}. One building per repository and one floor per merge. Latest merge in {latest}.">"""
+<img src="profile/open-source-skyline.svg?v={version}" width="100%" alt="{stats}. One building per repository and one floor per merge. Latest merge in {latest}.">"""
     index = [
         '<a name="profile-merges"></a>',
         "",
@@ -155,9 +157,14 @@ def render(user):
     latest, number = max(merges, key=lambda key: (merges[key], key))
     counts = Counter(repo for repo, _ in merges)
     readme = Path("README.md")
-    outputs = {readme: profile_text(readme.read_text(encoding="utf-8"), user, merges)}
+
     svg = skyline(counts, latest, number)
     ElementTree.fromstring(svg)
+    version = sha256(svg.encode()).hexdigest()[:12]
+    outputs = {readme: profile_text(readme.read_text(encoding="utf-8"), user, merges, version)}
+    for theme in ("light", "dark"):
+        tree = draw(counts, latest, number, theme == "dark")
+        outputs[Path(f"profile/city-{theme}.svg")] = ElementTree.tostring(tree, encoding="unicode") + "\n"
     outputs[Path("profile/open-source-skyline.svg")] = svg
     # Never touch a hand-written section or produce a timestamp-only commit.
     for path, content in outputs.items():
