@@ -39,7 +39,7 @@ jobs:
         run: |
           git add -- README.md
           if [ -f profile/open-source-skyline.svg ]; then
-            git add -- profile/open-source-skyline.svg
+            git add -- profile/open-source-skyline.svg profile/city-dark.svg profile/city-light.svg
           fi
           if git diff --cached --quiet; then
             echo "Profile is already current."
