@@ -14,9 +14,9 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[94 merged pull requests across 28 repositories](#profile-merges)** · Latest merge [**morluto/rea #23916**](https://github.com/morluto/rea/pull/23916)
+**[95 merged pull requests across 29 repositories](#profile-merges)** · Latest merge [**morluto/rea #23916**](https://github.com/morluto/rea/pull/23916)
 
-<img src="profile/open-source-skyline.svg" width="100%" alt="94 merged pull requests across 28 repositories. One building per repository and one floor per merge. Latest merge in morluto/rea.">
+<img src="profile/open-source-skyline.svg" width="100%" alt="95 merged pull requests across 29 repositories. One building per repository and one floor per merge. Latest merge in morluto/rea.">
 <!-- skyline:end -->
 
 ### Contributing to
@@ -36,7 +36,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 <a name="profile-merges"></a>
 
 <details>
-<summary><b>94 merged pull requests across 28 repositories</b></summary>
+<summary><b>95 merged pull requests across 29 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376) · [#77533](https://github.com/apache/airflow/pull/77533)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
@@ -63,9 +63,12 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 - NVIDIA/AutoFA · [#38](https://github.com/NVIDIA/AutoFA/pull/38) · [#39](https://github.com/NVIDIA/AutoFA/pull/39) · [#55](https://github.com/NVIDIA/AutoFA/pull/55)
 - openclaw/openclaw · [#221793](https://github.com/openclaw/openclaw/pull/221793)
 - python-ring-doorbell/python-ring-doorbell · [#566](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/566) · [#567](https://github.com/python-ring-doorbell/python-ring-doorbell/pull/567)
+- pytorch/pytorch · [#207131](https://github.com/pytorch/pytorch/pull/207131)
 - ray-project/ray · [#68155](https://github.com/ray-project/ray/pull/68155) · [#68790](https://github.com/ray-project/ray/pull/68790)
 - scipy/scipy · [#27215](https://github.com/scipy/scipy/pull/27215)
 - vllm-project/vllm · [#70435](https://github.com/vllm-project/vllm/pull/70435)
+
+PyTorch #207131 was closed after its changes [landed on main](https://github.com/pytorch/pytorch/commit/3102ecfed49b1b9f91ff8b67704b5cbb00045d22).
 
 </details>
 <!-- merges:end -->
