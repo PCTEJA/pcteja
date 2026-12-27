@@ -256,9 +256,9 @@ def draw(counts, latest, number, dark):
 
     def logo(i, x, y):
         w, h, paths = LOGOS[i]
-        z = [32, 34, 39, 41][i] / max(w, h)
+        z = [49, 51, 59, 61][i] / max(w, h)
         g(x, y)
-        rect(-25, -25, 50, 50, "#ffffff", 13)
+        rect(-34, -34, 68, 68, "#ffffff", 16)
         a(
             f'<g class="brand" transform="scale({z}) translate({-w / 2} {-h / 2})"><title>{names[i]}</title>'
         )
@@ -557,15 +557,23 @@ def draw(counts, latest, number, dark):
         g(32 + 524 * (order % 2), 175 + row * 292)
         rect(223, 0, 275, 254, url("dots"))
         street(i, entries, row)
-        rect(2, 1, 54, 54, edge, 15)
         if i < 4:
-            logo(i, 29, 28)
+            rect(0, -8, 72, 72, edge, 18)
+            logo(i, 36, 28)
         else:
+            rect(2, 1, 54, 54, edge, 15)
             rect(4, 3, 50, 50, bg, 13)
             rect(4, 3, 50, 50, main, 13, 0.12)
             icon(i - 4, 29, 28, accent)
-        t(70, 25, names[i], 27, ink, 700, sp=-0.6)
-        t(71, 53, (f"{tot[i]} PRs" if not offset else "Continued"), 21, accent, 650)
+        t(86 if i < 4 else 70, 25, names[i], 27, ink, 700, sp=-0.6)
+        t(
+            87 if i < 4 else 71,
+            53,
+            (f"{tot[i]} PRs" if not offset else "Continued"),
+            21,
+            accent,
+            650,
+        )
         for j, (repo, n) in enumerate(entries):
             title = labels.get(repo, repo.split("/")[-1])
             y = 94 + 30 * j
