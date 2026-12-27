@@ -16,7 +16,7 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 <!-- skyline:start -->
 **[95 merged pull requests across 29 repositories](#profile-merges)** · Latest merge [**morluto/rea #23916**](https://github.com/morluto/rea/pull/23916)
 
-<img src="profile/open-source-skyline.svg" width="100%" alt="95 merged pull requests across 29 repositories. One building per repository and one floor per merge. Latest merge in morluto/rea.">
+<img src="profile/open-source-skyline.svg?v=7be4f6d97c40" width="100%" alt="95 merged pull requests across 29 repositories. One building per repository and one floor per merge. Latest merge in morluto/rea.">
 <!-- skyline:end -->
 
 ### Contributing to
