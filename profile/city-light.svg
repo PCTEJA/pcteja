@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1400" viewBox="0 0 1080 1400" role="img" aria-labelledby="title desc"><title id="title">Open source skyline · 97 merged PRs in 29 repositories</title><desc id="desc">BerriAI/litellm: 1, NVIDIA/AutoFA: 4, apache/airflow: 3, apache/beam: 1, apache/fineract: 9, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, hummingbot/hummingbot: 1, jax-ml/jax: 1, microsoft/PyRIT: 2, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 37, npm/pacote: 1, openclaw/openclaw: 1, python-ring-doorbell/python-ring-doorbell: 2, pytorch/pytorch: 1, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1400" viewBox="0 0 1080 1400" role="img" aria-labelledby="title desc"><title id="title">Open source skyline · 98 merged PRs in 29 repositories</title><desc id="desc">BerriAI/litellm: 1, NVIDIA/AutoFA: 5, apache/airflow: 3, apache/beam: 1, apache/fineract: 9, apache/iceberg-python: 5, astral-sh/ruff: 3, cluely/unmodel: 1, dagster-io/dagster: 1, elevenlabs/packages: 2, filecoin-project/lotus: 1, getsentry/sentry-javascript: 1, google-labs-code/stitch-skills: 1, googleapis/google-cloud-python: 2, headroomlabs-ai/headroom: 2, hummingbot/hummingbot: 1, jax-ml/jax: 1, microsoft/PyRIT: 2, microsoft/debugpy: 2, microsoft/typespec: 1, microsoft/vscode-python-debugger: 7, morluto/rea: 37, npm/pacote: 1, openclaw/openclaw: 1, python-ring-doorbell/python-ring-doorbell: 2, pytorch/pytorch: 1, ray-project/ray: 2, scipy/scipy: 1, vllm-project/vllm: 1</desc>
 
 <style>
 @media(prefers-reduced-motion:no-preference){
@@ -20,7 +20,7 @@
 <rect x="0" y="0" width="1080" height="1400" rx="28" fill="#f9fbff" opacity="1" />
 <rect x="1" y="1" width="1078" height="1398" rx="27" fill="none" stroke="#d7e2f1" stroke-width="2" />
 <text x="40" y="49" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#4d6281" letter-spacing="2.6">OPEN SOURCE SKYLINE</text>
-<text x="38" y="116" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" fill="#10233e" letter-spacing="-1.9">97 merged PRs</text>
+<text x="38" y="116" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" fill="#10233e" letter-spacing="-1.9">98 merged PRs</text>
 <text x="414" y="114" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#4d6281" letter-spacing="0">across 29 repositories</text>
 <g transform="translate(883 45) rotate(0) scale(1)" opacity="1">
 <g class="move" style="--anim:signal 2.7s ease-in-out 0s infinite both;">
@@ -30,7 +30,7 @@
 <circle cx="0" cy="0" r="3.3" fill="#ffedaf" opacity="1" />
 </g>
 <text x="1039" y="51" text-anchor="end" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#4d6281" letter-spacing="2">LATEST MERGE</text>
-<text x="1039" y="105" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#10233e" letter-spacing="0">apache/fineract  #7195</text>
+<text x="1039" y="105" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600" fill="#10233e" letter-spacing="0">NVIDIA/AutoFA  #67</text>
 <path d="M40,151 1040,151" fill="none" stroke="#d7e2f1" stroke-width="1.6" opacity="1" />
 <path d="M540,176 540,1299" fill="none" stroke="#d7e2f1" stroke-width="1.3" opacity="1" />
 <path d="M40,443 1040,443" fill="none" stroke="#d7e2f1" stroke-width="1.3" opacity="1" />
@@ -389,103 +389,95 @@
 <g class="building"><title>apache/fineract · 9 merged PRs</title>
 <path d="M-19 0L0 -10L38 1L16 12Z" fill="#0c233e" stroke="none" stroke-width="1" opacity="0.2" />
 <g clip-path="url(#footprint)">
-<g class="move" style="--anim:build 1.27s cubic-bezier(.18,.68,.25,1) 0.0s 1 both;--height:95.95959595959596px">
+<g class="move" style="--anim:build 1.3s cubic-bezier(.18,.68,.25,1) 0.0s 1 both;--height:110.1010101010101px">
 <g transform="translate(0 10) skewY(26.565)">
-<rect x="-20" y="-95.96" width="20" height="95.96" rx="0" fill="#f58b3f" opacity="1" />
+<rect x="-20" y="-110.1" width="20" height="110.1" rx="0" fill="#f58b3f" opacity="1" />
 <g class="floor">
-<rect x="-20" y="-10.66" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-8.0" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.76" />
-<rect x="-9" y="-8.0" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="-20" y="-12.23" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-9.18" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="-9" y="-9.18" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.86" />
 </g>
 <g class="floor">
-<rect x="-20" y="-21.32" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-18.66" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.54" />
-<rect x="-9" y="-18.66" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="-20" y="-24.47" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-21.41" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="-9" y="-21.41" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.85" />
 </g>
 <g class="floor">
-<rect x="-20" y="-31.99" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-29.32" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.9" />
-<rect x="-9" y="-29.32" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="-20" y="-36.7" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-33.64" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="-9" y="-33.64" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.68" />
 </g>
 <g class="floor">
-<rect x="-20" y="-42.65" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-39.98" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.39" />
-<rect x="-9" y="-39.98" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="-20" y="-48.93" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-45.88" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<rect x="-9" y="-45.88" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.76" />
 </g>
 <g class="floor">
-<rect x="-20" y="-53.31" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-50.65" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.86" />
-<rect x="-9" y="-50.65" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="-20" y="-61.17" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-58.11" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="-9" y="-58.11" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.54" />
 </g>
 <g class="floor">
-<rect x="-20" y="-63.97" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-61.31" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.85" />
-<rect x="-9" y="-61.31" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="-20" y="-73.4" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-70.34" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="-9" y="-70.34" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.9" />
 </g>
 <g class="floor">
-<rect x="-20" y="-74.64" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-71.97" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.68" />
-<rect x="-9" y="-71.97" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<rect x="-20" y="-85.63" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-82.58" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="-9" y="-82.58" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.39" />
 </g>
 <g class="floor">
-<rect x="-20" y="-85.3" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-82.63" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.76" />
-<rect x="-9" y="-82.63" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="-20" y="-97.87" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-94.81" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="-9" y="-94.81" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.86" />
 </g>
 <g class="floor">
-<rect x="-20" y="-95.96" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
-<rect x="-17" y="-93.29" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.54" />
-<rect x="-9" y="-93.29" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="-20" y="-110.1" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.8" />
+<rect x="-17" y="-107.04" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="-9" y="-107.04" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.85" />
 </g>
-<g class="move" style="--anim:gleam 10s ease-in-out 0.0s infinite both;--top:-77.95959595959596px">
+<g class="move" style="--anim:gleam 10s ease-in-out 0.0s infinite both;--top:-92.1010101010101px">
 <rect x="-20" y="-18" width="20" height="18" rx="0" fill="url(#shine)" opacity="0.53" />
 </g></g>
 <g transform="translate(0 10) skewY(-26.565)">
-<rect x="0" y="-95.96" width="20" height="95.96" rx="0" fill="#b94a16" opacity="1" />
-<rect x="0" y="-10.66" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-8.0" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.85" />
-<rect x="11" y="-8.0" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.9" />
-<rect x="0" y="-21.32" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-18.66" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.68" />
-<rect x="11" y="-18.66" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.39" />
-<rect x="0" y="-31.99" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-29.32" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.76" />
-<rect x="11" y="-29.32" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.86" />
-<rect x="0" y="-42.65" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-39.98" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.54" />
-<rect x="11" y="-39.98" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.85" />
-<rect x="0" y="-53.31" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-50.65" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.9" />
-<rect x="11" y="-50.65" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.68" />
-<rect x="0" y="-63.97" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-61.31" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.39" />
-<rect x="11" y="-61.31" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.76" />
-<rect x="0" y="-74.64" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-71.97" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.86" />
-<rect x="11" y="-71.97" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.54" />
-<rect x="0" y="-85.3" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-82.63" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.85" />
-<rect x="11" y="-82.63" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.9" />
-<rect x="0" y="-95.96" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
-<rect x="3" y="-93.29" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.68" />
-<rect x="11" y="-93.29" width="5.6" height="5.86" rx="0.35" fill="#f6fdff" opacity="0.39" />
-<g class="move" style="--anim:gleam 10s ease-in-out 0.0s infinite both;--top:-77.95959595959596px">
+<rect x="0" y="-110.1" width="20" height="110.1" rx="0" fill="#b94a16" opacity="1" />
+<rect x="0" y="-12.23" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-9.18" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="11" y="-9.18" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="0" y="-24.47" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-21.41" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="11" y="-21.41" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<rect x="0" y="-36.7" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-33.64" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="11" y="-33.64" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="0" y="-48.93" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-45.88" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="11" y="-45.88" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="0" y="-61.17" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-58.11" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="11" y="-58.11" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="0" y="-73.4" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-70.34" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<rect x="11" y="-70.34" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="0" y="-85.63" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-82.58" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="11" y="-82.58" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="0" y="-97.87" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-94.81" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="11" y="-94.81" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="0" y="-110.1" width="20" height="1.65" rx="0" fill="#ffbf8a" opacity="0.46" />
+<rect x="3" y="-107.04" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="11" y="-107.04" width="5.6" height="6.73" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<g class="move" style="--anim:gleam 10s ease-in-out 0.0s infinite both;--top:-92.1010101010101px">
 <rect x="0" y="-18" width="20" height="18" rx="0" fill="url(#shine)" opacity="0.53" />
 </g></g>
-<g transform="translate(0 -95.96) rotate(0) scale(1)" opacity="1">
+<g transform="translate(0 -110.1) rotate(0) scale(1)" opacity="1">
 <path d="M-20 0L0 -10L20 0L0 10Z" fill="#ffbf8a" stroke="none" stroke-width="1" opacity="1" />
 <path d="M-16 0L0 -8L16 0L0 8Z" fill="none" stroke="#f58b3f" stroke-width="1.3" opacity="0.75" />
 <path d="M-9 0V-6L0 -1.5V4.5Z" fill="#f58b3f" stroke="none" stroke-width="1" opacity="1" />
 <path d="M0 4.5V-1.5L9 -6V0Z" fill="#b94a16" stroke="none" stroke-width="1" opacity="1" />
 <path d="M-9 -6L0 -10.5L9 -6L0 -1.5Z" fill="#ffbf8a" stroke="none" stroke-width="1" opacity="1" />
-<path d="M0,-7 0,-23" fill="none" stroke="#586d88" stroke-width="2.5" opacity="1" />
-<g transform="translate(0 -23) rotate(0) scale(1)" opacity="1">
-<g class="move" style="--anim:signal 2.7s ease-in-out 0s infinite both;">
-<ellipse cx="0" cy="0" rx="9" ry="9" fill="none" stroke="#eb7411" stroke-width="1.5" stroke-dasharray="none" opacity="1" />
-</g>
-<circle cx="0" cy="0" r="7" fill="#eb7411" opacity="1" />
-<circle cx="0" cy="0" r="3.3" fill="#ffedaf" opacity="1" />
-</g>
 </g></g></g></g></g>
 <g transform="translate(141 -59.5) rotate(0) scale(0.99)" opacity="1">
 <g class="building"><title>apache/iceberg-python · 5 merged PRs</title>
@@ -662,13 +654,6 @@
 <text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#b94a16" letter-spacing="0">18 PRs</text>
 <text x="5" y="94" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0">Fineract</text>
 <text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#b94a16" letter-spacing="0">9</text>
-<g transform="translate(232 87) rotate(0) scale(1)" opacity="1">
-<g class="move" style="--anim:signal 2.7s ease-in-out 0s infinite both;">
-<ellipse cx="0" cy="0" rx="9" ry="9" fill="none" stroke="#eb7411" stroke-width="1.5" stroke-dasharray="none" opacity="1" />
-</g>
-<circle cx="0" cy="0" r="7" fill="#eb7411" opacity="1" />
-<circle cx="0" cy="0" r="3.3" fill="#ffedaf" opacity="1" />
-</g>
 <text x="5" y="124" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0">PyIceberg</text>
 <text x="213" y="124" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#b94a16" letter-spacing="0">5</text>
 <text x="5" y="154" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0">Airflow</text>
@@ -915,58 +900,74 @@
 <path d="M-12 -4Q-7 -25 0 -4Q7 -25 12 -4M0 -4V-26" fill="none" stroke="#e5ffff" stroke-width="2.2" opacity="1" />
 </g></g>
 <g transform="translate(144 -61.0) rotate(0) scale(1.24)" opacity="1">
-<g class="building"><title>NVIDIA/AutoFA · 4 merged PRs</title>
+<g class="building"><title>NVIDIA/AutoFA · 5 merged PRs</title>
 <path d="M-19 0L0 -10L38 1L16 12Z" fill="#0c233e" stroke="none" stroke-width="1" opacity="0.2" />
 <g clip-path="url(#footprint)">
-<g class="move" style="--anim:build 1.22s cubic-bezier(.18,.68,.25,1) 0.16s 1 both;--height:72px">
+<g class="move" style="--anim:build 1.22s cubic-bezier(.18,.68,.25,1) 0.16s 1 both;--height:70.16129032258064px">
 <g transform="translate(0 10) skewY(26.565)">
-<rect x="-20" y="-72" width="20" height="72" rx="0" fill="#7eb633" opacity="1" />
+<rect x="-20" y="-70.16" width="20" height="70.16" rx="0" fill="#7eb633" opacity="1" />
 <g class="floor">
-<rect x="-20" y="-18.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
-<rect x="-17" y="-13.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.86" />
-<rect x="-9" y="-13.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="-20" y="-14.03" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
+<rect x="-17" y="-10.52" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="-9" y="-10.52" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.54" />
 </g>
 <g class="floor">
-<rect x="-20" y="-36.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
-<rect x="-17" y="-31.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.85" />
-<rect x="-9" y="-31.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="-20" y="-28.06" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
+<rect x="-17" y="-24.56" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="-9" y="-24.56" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.9" />
 </g>
 <g class="floor">
-<rect x="-20" y="-54.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
-<rect x="-17" y="-49.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.68" />
-<rect x="-9" y="-49.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<rect x="-20" y="-42.1" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
+<rect x="-17" y="-38.59" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="-9" y="-38.59" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.39" />
 </g>
 <g class="floor">
-<rect x="-20" y="-72.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
-<rect x="-17" y="-67.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.76" />
-<rect x="-9" y="-67.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="-20" y="-56.13" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
+<rect x="-17" y="-52.62" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="-9" y="-52.62" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.86" />
 </g>
-<g class="move" style="--anim:gleam 10s ease-in-out 0.48s infinite both;--top:-54px">
+<g class="floor">
+<rect x="-20" y="-70.16" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.8" />
+<rect x="-17" y="-66.65" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="-9" y="-66.65" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.85" />
+</g>
+<g class="move" style="--anim:gleam 10s ease-in-out 0.48s infinite both;--top:-52.16129032258064px">
 <rect x="-20" y="-18" width="20" height="18" rx="0" fill="url(#shine)" opacity="0.53" />
 </g></g>
 <g transform="translate(0 10) skewY(-26.565)">
-<rect x="0" y="-72" width="20" height="72" rx="0" fill="#416f12" opacity="1" />
-<rect x="0" y="-18.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
-<rect x="3" y="-13.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.9" />
-<rect x="11" y="-13.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.68" />
-<rect x="0" y="-36.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
-<rect x="3" y="-31.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.39" />
-<rect x="11" y="-31.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.76" />
-<rect x="0" y="-54.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
-<rect x="3" y="-49.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.86" />
-<rect x="11" y="-49.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.54" />
-<rect x="0" y="-72.0" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
-<rect x="3" y="-67.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.85" />
-<rect x="11" y="-67.5" width="5.6" height="9.9" rx="0.35" fill="#f6fdff" opacity="0.9" />
-<g class="move" style="--anim:gleam 10s ease-in-out 0.48s infinite both;--top:-54px">
+<rect x="0" y="-70.16" width="20" height="70.16" rx="0" fill="#416f12" opacity="1" />
+<rect x="0" y="-14.03" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
+<rect x="3" y="-10.52" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="11" y="-10.52" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="0" y="-28.06" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
+<rect x="3" y="-24.56" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<rect x="11" y="-24.56" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.76" />
+<rect x="0" y="-42.1" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
+<rect x="3" y="-38.59" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.86" />
+<rect x="11" y="-38.59" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.54" />
+<rect x="0" y="-56.13" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
+<rect x="3" y="-52.62" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.85" />
+<rect x="11" y="-52.62" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.9" />
+<rect x="0" y="-70.16" width="20" height="1.65" rx="0" fill="#c3eb83" opacity="0.46" />
+<rect x="3" y="-66.65" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.68" />
+<rect x="11" y="-66.65" width="5.6" height="7.72" rx="0.35" fill="#f6fdff" opacity="0.39" />
+<g class="move" style="--anim:gleam 10s ease-in-out 0.48s infinite both;--top:-52.16129032258064px">
 <rect x="0" y="-18" width="20" height="18" rx="0" fill="url(#shine)" opacity="0.53" />
 </g></g>
-<g transform="translate(0 -72) rotate(0) scale(1)" opacity="1">
+<g transform="translate(0 -70.16) rotate(0) scale(1)" opacity="1">
 <path d="M-20 0L0 -10L20 0L0 10Z" fill="#c3eb83" stroke="none" stroke-width="1" opacity="1" />
 <path d="M-16 0L0 -8L16 0L0 8Z" fill="none" stroke="#7eb633" stroke-width="1.3" opacity="0.75" />
 <path d="M-9 0V-6L0 -1.5V4.5Z" fill="#7eb633" stroke="none" stroke-width="1" opacity="1" />
 <path d="M0 4.5V-1.5L9 -6V0Z" fill="#416f12" stroke="none" stroke-width="1" opacity="1" />
 <path d="M-9 -6L0 -10.5L9 -6L0 -1.5Z" fill="#c3eb83" stroke="none" stroke-width="1" opacity="1" />
+<path d="M0,-7 0,-23" fill="none" stroke="#586d88" stroke-width="2.5" opacity="1" />
+<g transform="translate(0 -23) rotate(0) scale(1)" opacity="1">
+<g class="move" style="--anim:signal 2.7s ease-in-out 0s infinite both;">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="none" stroke="#eb7411" stroke-width="1.5" stroke-dasharray="none" opacity="1" />
+</g>
+<circle cx="0" cy="0" r="7" fill="#eb7411" opacity="1" />
+<circle cx="0" cy="0" r="3.3" fill="#ffedaf" opacity="1" />
+</g>
 </g></g></g></g></g>
 <g transform="translate(73 12.5) rotate(0) scale(0.75)" opacity="1">
 <ellipse cx="2" cy="1" rx="9" ry="3" fill="#0d2944" stroke="none" stroke-width="1" stroke-dasharray="none" opacity="0.22" />
@@ -999,9 +1000,16 @@
 <path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z" fill="#76b900" stroke="none" stroke-width="1" opacity="1" />
 </g></g>
 <text x="86" y="25" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#10233e" letter-spacing="-0.6">NVIDIA</text>
-<text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#416f12" letter-spacing="0">4 PRs</text>
+<text x="87" y="53" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650" fill="#416f12" letter-spacing="0">5 PRs</text>
 <text x="5" y="94" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#10233e" letter-spacing="0">AutoFA</text>
-<text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#416f12" letter-spacing="0">4</text>
+<text x="213" y="94" text-anchor="end" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#416f12" letter-spacing="0">5</text>
+<g transform="translate(232 87) rotate(0) scale(1)" opacity="1">
+<g class="move" style="--anim:signal 2.7s ease-in-out 0s infinite both;">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="none" stroke="#eb7411" stroke-width="1.5" stroke-dasharray="none" opacity="1" />
+</g>
+<circle cx="0" cy="0" r="7" fill="#eb7411" opacity="1" />
+<circle cx="0" cy="0" r="3.3" fill="#ffedaf" opacity="1" />
+</g>
 </g>
 <g transform="translate(32 759) rotate(0) scale(1)" opacity="1">
 <rect x="223" y="0" width="275" height="254" rx="0" fill="url(#dots)" opacity="1" />
