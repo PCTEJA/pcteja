@@ -14,9 +14,9 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 ## Open source
 
 <!-- skyline:start -->
-**[100 merged pull requests across 29 repositories](#profile-merges)** · Latest merge [**apache/airflow #78065**](https://github.com/apache/airflow/pull/78065)
+**[102 merged pull requests across 29 repositories](#profile-merges)** · Latest merge [**apache/iceberg-python #5127**](https://github.com/apache/iceberg-python/pull/5127)
 
-<img src="profile/open-source-skyline.svg?v=5e6f3ffda9fa" width="100%" alt="100 merged pull requests across 29 repositories. One building per repository and one floor per merge. Latest merge in apache/airflow.">
+<img src="profile/open-source-skyline.svg?v=2e8b7e9e5dee" width="100%" alt="102 merged pull requests across 29 repositories. One building per repository and one floor per merge. Latest merge in apache/iceberg-python.">
 <!-- skyline:end -->
 
 ### Contributing to
@@ -36,12 +36,12 @@ I'm **Teja Piepur Chakravarthi**, an MS student in computer science at the **Uni
 <a name="profile-merges"></a>
 
 <details>
-<summary><b>100 merged pull requests across 29 repositories</b></summary>
+<summary><b>102 merged pull requests across 29 repositories</b></summary>
 
 - apache/airflow · [#77290](https://github.com/apache/airflow/pull/77290) · [#77376](https://github.com/apache/airflow/pull/77376) · [#77533](https://github.com/apache/airflow/pull/77533) · [#78065](https://github.com/apache/airflow/pull/78065)
 - apache/beam · [#41556](https://github.com/apache/beam/pull/41556)
 - apache/fineract · [#7194](https://github.com/apache/fineract/pull/7194) · [#7195](https://github.com/apache/fineract/pull/7195) · [#7316](https://github.com/apache/fineract/pull/7316) · [#7407](https://github.com/apache/fineract/pull/7407) · [#7408](https://github.com/apache/fineract/pull/7408) · [#7413](https://github.com/apache/fineract/pull/7413) · [#7427](https://github.com/apache/fineract/pull/7427) · [#7428](https://github.com/apache/fineract/pull/7428) · [#7507](https://github.com/apache/fineract/pull/7507)
-- apache/iceberg-python · [#4498](https://github.com/apache/iceberg-python/pull/4498) · [#4505](https://github.com/apache/iceberg-python/pull/4505) · [#4710](https://github.com/apache/iceberg-python/pull/4710) · [#4815](https://github.com/apache/iceberg-python/pull/4815) · [#4827](https://github.com/apache/iceberg-python/pull/4827)
+- apache/iceberg-python · [#4498](https://github.com/apache/iceberg-python/pull/4498) · [#4505](https://github.com/apache/iceberg-python/pull/4505) · [#4710](https://github.com/apache/iceberg-python/pull/4710) · [#4815](https://github.com/apache/iceberg-python/pull/4815) · [#4827](https://github.com/apache/iceberg-python/pull/4827) · [#5075](https://github.com/apache/iceberg-python/pull/5075) · [#5127](https://github.com/apache/iceberg-python/pull/5127)
 - astral-sh/ruff · [#31803](https://github.com/astral-sh/ruff/pull/31803) · [#31841](https://github.com/astral-sh/ruff/pull/31841) · [#31844](https://github.com/astral-sh/ruff/pull/31844)
 - BerriAI/litellm · [#53769](https://github.com/BerriAI/litellm/pull/53769)
 - cluely/unmodel · [#13](https://github.com/cluely/unmodel/pull/13)
